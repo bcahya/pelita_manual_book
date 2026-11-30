@@ -105,17 +105,26 @@ Penentuan adjustment plus atau minus dikonfigurasi di level **Document Type**, s
 
 1. Buka menu **Inventory Decrease/Increase**.
 2. Input field pada header:
+
 - **Warehouse** — Tentukan warehouse inventory yang akan diproses.
 - **Movement Date** — Tanggal adjustment dilakukan.
 - **Document Type** — Tipe dokumen yang digunakan.
 - **Cost Center** — Dimensi tambahan untuk financial report.
+
 3. Masuk ke **Internal Use Line**, kemudian input field berikut:
+
 - **Locator** — Lokasi inventory yang akan diproses.
 - **Product** — Artikel yang akan diproses.
 - **Qty** — Quantity produk yang akan di-adjust.
-- **Attribute Set Instance** — Nomor ASI yang akan diproses _(jika ada)_.
-4. Klik **Save**.
-5. Klik **Complete** pada dokumen Inventory Decrease/Increase.
+
+4. Jika produk menggunakan ASI, masuk ke tab **Attribute**.
+5. Klik **Attribute Set Instance**.
+6. Klik **Select Existing Record**.
+7. Pilih **nomor ASI** yang akan diproses.
+8. Klik **OK**.
+9. Tentukan **Movement Qty**.
+10. Klik **Save**.
+11. Klik **Complete** pada dokumen Inventory Decrease/Increase.
 
 ### Ketentuan Adjustment
 
