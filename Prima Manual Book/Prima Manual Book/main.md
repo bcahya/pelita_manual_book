@@ -97,3 +97,5 @@
 .include {Konfigurasi di Server/Konfigurasi di Server.md}
 .include {Tools/Tools.md}
 .include {Security di iDempiere/Security di iDempiere.md}
+.include {Business Partner/Business Partner.md}
+.include {Register Saldo Bank/Register Saldo Bank.md}
