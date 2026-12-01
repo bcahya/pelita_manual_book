@@ -1321,3 +1321,30 @@ Ikuti langkah berikut untuk mengakses Laporan Harga Vendor Termurah:
 Berikut contoh Laporan Harga Vendor Termurah:
 
 ![harga](../harga_termurah.png "Laporan Harga Vendor Termurah") {#Figure418}
+
+## Export Print Journal Status
+
+Ikuti langkah berikut untuk mengakses Export Print Journal Status:
+
+1. Buka menu **SIS Export Print Journal Status**.
+2. Tentukan **Periode** yang akan dicek.
+3. Tentukan **Status Jurnal** yang akan dicek.
+4. Klik **OK**.
+
+Berikut contoh Export Print Journal Status:
+
+![jurnal](../print_jurnal.png "Export Print Journal Status") {#Figure419}
+
+## Export Transaksi Bank Detail
+
+Ikuti langkah berikut untuk mengakses Export Transaksi Bank Detail:
+
+1. Buka menu **SIS Export Export Transaksi Bank Detail**.
+2. Tentukan **Accounting Date**.
+3. Tentukan **Bank**.
+4. Tentukan **Bank Account** yang akan dicek.
+5. Klik **OK**.
+
+Berikut contoh Export Transaksi Bank Detail:
+
+![jurnal](../trx_bank_detail.png "Export Transaksi Bank Detail") {#Figure420}

@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Prima Manual Book/main.md",
+                "file": "Prima Manual Book/Mekanisme Movement/Mekanisme Movement.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "main"
+              "title": "Mekanisme Movement"
             }
           }
         ]
@@ -53,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "main.md",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": true,
                 "collapseAll": false,
@@ -196,10 +196,22 @@
   },
   "active": "069fb2af657edcc7",
   "lastOpenFiles": [
-    "Prima Manual Book/Konfigurasi Charge/Konfigurasi Charge.md",
-    "Prima Manual Book/main.md",
-    "Prima Manual Book/Material Management/Material Management.md",
+    "vol_product.png",
+    "Prima Manual Book/vol_product.png",
+    "Prima Manual Book/Routing/Routing.md",
+    "Prima Manual Book/Mekanisme Movement/Mekanisme Movement.md",
+    "Prima Manual Book/Invoice Bayangan/Invoice Bayangan.md",
+    "Prima Manual Book/Business Partner/Business Partner.md",
     "Prima Manual Book/Report/Report.md",
+    "trx_bank_detail.png",
+    "Prima Manual Book/trx_bank_detail.png",
+    "Prima Manual Book/print_jurnal.png",
+    "Prima Manual Book/POP BoM dan MO/Inventory Move POP.md",
+    "move_manual.png",
+    "Prima Manual Book/move_manual.png",
+    "Prima Manual Book/main.md",
+    "Prima Manual Book/Konfigurasi Charge/Konfigurasi Charge.md",
+    "Prima Manual Book/Material Management/Material Management.md",
     "Prima Manual Book/harga_termurah.png",
     "Prima Manual Book/Register Saldo Bank/Register Saldo Bank.md",
     "Prima Manual Book/header_register_bank.png",
@@ -209,21 +221,12 @@
     "Prima Manual Book/Kontra Bon/Kontra Bon.md",
     "Prima Manual Book/Format Report/Format Report.md",
     "Prima Manual Book/print_rtv.png",
-    "hpp_pop.png",
-    "Prima Manual Book/hpp_pop.png",
-    "listing_invoice.png",
-    "Prima Manual Book/listing_invoice.png",
-    "view_penyelesaian_inv.png",
-    "Prima Manual Book/view_penyelesaian_inv.png",
-    "Prima Manual Book/Invoice Bayangan/Invoice Bayangan.md",
     "Prima Manual Book/Konfigurasi Document Type/Konfigurasi Document Type.md",
     "Prima Manual Book/Document Type/Document Type.md",
     "Prima Manual Book/Mekanisme Pembayaran/Mekanisme Pembayaran.md",
-    "Prima Manual Book/Mekanisme Movement/Mekanisme Movement.md",
     "Prima Manual Book/Petty Cash dan Kartu Fleet/Petty Cash dan Kartu Fleet.md",
     "Prima Manual Book/Purchase Order/Purchase Order.md",
     "Prima Manual Book/Import Data/Import Data.md",
-    "Prima Manual Book/Business Partner/Business Partner.md",
     "Prima Manual Book/Allowance Penerimaan atau Material Receipt/Allowance Penerimaan atau Material Receipt.md",
     "Prima Manual Book/Business Partner",
     "Prima Manual Book/Project Management/Project Management.md",
@@ -231,9 +234,6 @@
     "Prima Manual Book/Report Stock/Report Kartu Stock.md",
     "Prima Manual Book/Report Stock/Report Stock per Artikel.md",
     "Prima Manual Book/POP BoM dan MO/Production Order Planning Subcon.md",
-    "Prima Manual Book/Routing/Routing.md",
-    "Prima Manual Book/POP BoM dan MO/Inventory Move POP.md",
-    "Prima Manual Book/Konfigurasi di Server/Konfigurasi di Server.md",
     "Prima Manual Book/Payment Term",
     "Prima Manual Book/Konfigurasi di Server",
     "Prima Manual Book/Bank Statement",

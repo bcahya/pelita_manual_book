@@ -115,7 +115,11 @@ Ikuti langkah berikut untuk membuat Inventory Move POP Manual:
 12. Klik **Save**.
 13. Klik **Complete** pada dokumen Movement.
 
-Inventory Move yang dibuat secara manual tetap terhubung dengan **Manufacturing Order** dan **Production Order Planning** terkait. Saat dilakukan pengecekan Inventory Move untuk POP tersebut, dokumen yang dibuat manual akan tetap muncul bersama dokumen lainnya.
+Inventory Move yang dibuat secara manual tetap terhubung dengan **Manufacturing Order (MO)** dan **Production Order Planning (POP)** terkait. Karena mereferensikan POP dan MO, dokumen tersebut otomatis muncul pada tab **Movement** di POP, bersama dokumen Inventory Move lainnya.
+
+![move](../move_manual.png "Inventory Move POP Manual") {#Figure418}
+
+Dengan demikian, user dapat mengetahui seluruh movement atas POP tersebut, termasuk yang dibuat secara manual, sehingga proses penelusuran movement menjadi lebih mudah.
 ## Warehouse Production
 
 Dalam proses Production Order Planning, bahan mentah melewati beberapa tahap produksi sebelum menjadi barang jadi. Setiap tahap produksi menggunakan warehouse yang berbeda. Untuk menandai warehouse mana yang digunakan pada tahap produksi tertentu, lakukan konfigurasi pada field **Warehouse Production**.

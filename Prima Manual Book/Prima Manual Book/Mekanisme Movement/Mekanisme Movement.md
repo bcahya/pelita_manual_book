@@ -221,7 +221,9 @@ Ikuti langkah berikut untuk membuat master data kendaraan:
 
 ![kendaraan](../kendaraan.png "Nama dan Nomor Polisi Kendaraan") {#Figure302}
 
-4. Klik **Save**.
+4. Masukkan kapasitas volume maksimum kendaraan pada field **Max Volume** — opsional.
+5. Masukkan kapasitas tonase  kendaraan dalam satuan kilogram (kg) — opsional.
+6. Klik **Save**.
 
 Setiap dokumen ekspedisi akan menampilkan informasi **nama supir**, **kernet**, **nomor kendaraan**, dan **jenis kendaraan**, sehingga perusahaan dapat memantau pengiriman barang secara lengkap dan akurat.
 
@@ -279,11 +281,18 @@ User dapat membuat rute dengan langkah berikut:
 
 7. Klik **Save**.
 
-### Konfigurasi Volume Product
+### Konfigurasi Volume dan Tonase Product
 
-Selain menentukan rute, user perlu mengisi volume pada setiap product yang akan diproses melalui ekspedisi.
+Selain mengonfigurasi rute ekspedisi, user perlu melengkapi informasi volume dan tonase pada setiap Product yang akan diproses melalui ekspedisi.
 
-Pada **Product Master**, isi field **Volume** dengan volume masing-masing product. Sistem menggunakan informasi tersebut untuk menghitung total volume product pada proses **Inventory Move** dan **Expedition**.
+Pada menu **Product**, buka data Product yang akan dikonfigurasi, kemudian lengkapi informasi berikut:
+
+- **Volume**: Masukkan nilai volume masing-masing Product sesuai dengan kapasitas yang digunakan.
+- **Tonase (kg)**: Masukkan berat masing-masing Product dalam satuan kilogram (kg).
+
+![product](../vol_product.png "Konfigurasi Volume dan Tonase di Product") (#Figure421)
+
+Sistem menggunakan informasi Volume dan Tonase yang telah dikonfigurasi pada Product Master untuk menghitung total volume dan tonase berdasarkan quantity Product pada proses **Inventory Move** dan **Expedition**. Informasi tersebut menjadi acuan dalam menyesuaikan kapasitas kendaraan dengan total muatan yang akan dikirim.
 
 ### Membuat Inventory Move dari RDO
 
