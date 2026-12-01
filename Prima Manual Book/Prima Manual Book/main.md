@@ -1,4 +1,4 @@
-.docname {20261116 Pelita Prima Manual Book}
+.docname {20261201 Pelita Prima Manual Book}
 .doctype {paged}
 .doclang {English}
 .theme {paperwhite} layout:{latex}
@@ -11,7 +11,7 @@
 .pagemargin {bottomright}
     .currentpage
 .pagemargin {bottomleft}
-    Versi 2026-11-16
+    Versi 2026-12-01
 .pageformat margin:{2cm}
 .pageformat bordertop:{1px} borderbottom:{1px}
 
@@ -30,6 +30,7 @@
 
 .css { h1 { font-size: 1.5em; margin-bottom:0.4em;} h2 { font-size: 1.25em; margin-top: 0.8em; margin-bottom:0.5em; } h3 { font-size: 1.1em; margin-top: 0.8em; margin-bottom:0.5em; } p { margin-top:0.5em; margin-bottom:0.5em;}}
 
+.include {Business Partner/Business Partner.md}
 .include {Item Type Product/Product Segment.md}
 .include {Item Type Product/Item Type Product.md}
 .include {Item Type Product/Implementasi Item Type di Product.md}
@@ -92,10 +93,9 @@
 .include {Invoice Bayangan/Invoice Bayangan.md}
 .include {Petty Cash dan Kartu Fleet/Petty Cash dan Kartu Fleet.md}
 .include {Kontra Bon/Kontra Bon.md}
+.include {Register Saldo Bank/Register Saldo Bank.md}
 .include {Konfigurasi Document Type/Konfigurasi Document Type.md}
 .include {Konfigurasi Charge/Konfigurasi Charge.md}
 .include {Konfigurasi di Server/Konfigurasi di Server.md}
 .include {Tools/Tools.md}
 .include {Security di iDempiere/Security di iDempiere.md}
-.include {Business Partner/Business Partner.md}
-.include {Register Saldo Bank/Register Saldo Bank.md}
