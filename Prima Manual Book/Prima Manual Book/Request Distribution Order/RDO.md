@@ -103,11 +103,12 @@ Ikuti langkah berikut untuk memproses RDO dengan multi warehouse tujuan:
 
 1. Buka menu **SIS RDO**.
 2. Tentukan **warehouse** dan **locator** asal.
-3. Klik **Generate RDO Line**.
-4. Tentukan **produk** dan **quantity** yang akan diproses.
-5. Klik **SIS Generate RDO Line**.
-6. Masuk ke tab **Line**.
-7. Tentukan **warehouse** dan **locator** tujuan untuk produk yang akan diproses.
+3. Tentukan **Sales Region**.
+4. Klik **Generate RDO Line**.
+5. Tentukan **produk** dan **quantity** yang akan diproses.
+6. Klik **SIS Generate RDO Line**.
+7. Masuk ke tab **Line**.
+8. Tentukan **warehouse** dan **locator** tujuan untuk produk yang akan diproses. Jika **Sales Region** ditentukan di header, Warehouse dan Locator tujuan otomatis menyesuaikan dengan Sales Region tersebut.
 
 ![wh](../rdo_line.png "Penentuan Warehouse Tujuan") {#Figure306}
 
@@ -123,6 +124,12 @@ Saat RDO di-complete, sistem otomatis membuat dokumen **Inventory Move Delivery*
 
 Dokumen Inventory Move Receipt yang ter-create dikonsolidasikan berdasarkan **warehouse tujuan** — jika beberapa produk dalam satu RDO memiliki warehouse tujuan yang sama, sistem menggabungkannya dalam satu dokumen. Dengan demikian, jumlah dokumen Inventory Move yang terbentuk sesuai dengan jumlah warehouse tujuan yang berbeda pada RDO Line.
 
+Pada tab **RDO Delivery** dan **RDO Receipt**, terdapat penambahan field **Warehouse Target** untuk menampilkan informasi warehouse yang menjadi tujuan atau asal pergerakan barang.
+
+- **RDO Delivery**: Field Warehouse Target menampilkan Warehouse tujuan pengiriman barang.
+- **RDO Receipt**: Field Warehouse Target menampilkan Warehouse asal penerimaan barang.
+
+Penambahan field ini memudahkan user untuk mengetahui informasi Warehouse asal dan Warehouse tujuan yang sebenarnya pada setiap transaksi RDO.
 ## Mekanisme Inventory Move Receipt
 
 Pada mekanisme RDO sebelumnya, saat RDO di-complete sistem otomatis membuat dokumen **Inventory Move Delivery** dan **Receipt**. Saat ini telah dilakukan penyesuaian — penerimaan (_receipt_) dapat dilakukan secara manual, sehingga saat RDO di-complete sistem **tidak lagi** otomatis membuat Inventory Move Receipt.

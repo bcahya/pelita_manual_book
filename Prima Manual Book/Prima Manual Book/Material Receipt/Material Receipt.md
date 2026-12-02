@@ -64,7 +64,7 @@ Untuk transaksi yang menggunakan **ASI**, quantity yang tercantum pada ASI harus
 
 Sistem melakukan validasi dengan membandingkan quantity ASI dengan quantity pada MR. **Quantity ASI dan quantity MR harus sama** agar MR dapat diproses. Apabila terdapat perbedaan quantity antara ASI dan MR, sistem tidak dapat memproses MR sampai quantity pada keduanya tersebut disesuaikan.
 
-Ketentuan ini berlaku baik apabila quantity MR lebih kecil maupun lebih besar dari quantity yang tercantum pada ASI.
+Ketentuan ini berlaku baik apabila quantity MR lebih kecil maupun lebih besar dari quantity yang tercantum pada ASI. Pada **Receipt Line**, sistem otomatis mengisi field **Qty ASI** berdasarkan nilai **Movement Qty** dari masing-masing ASI. Field ini menampilkan total quantity dari seluruh ASI yang terkait dengan Receipt Line tersebut.
 
 ### Informasi Qty ASI di MR/BPB
 

@@ -1348,3 +1348,30 @@ Ikuti langkah berikut untuk mengakses Export Transaksi Bank Detail:
 Berikut contoh Export Transaksi Bank Detail:
 
 ![jurnal](../trx_bank_detail.png "Export Transaksi Bank Detail") {#Figure420}
+
+## Print Out DP Vendor Cash
+
+Ikuti langkah berikut untuk mengakses Print Out DP  Vendor Cash:
+
+1. Buka menu **Payment and Receipt**.
+2. Klik tombol **Setting (⚙)**.
+3. Klik **Print Document Payment**.
+4. Klik **DP Vendor Cash**
+5. Klik **OK**.
+
+Berikut contoh Print Out DP  Vendor Cash:
+
+![dp](../dp_cash.png "Print Out DP Vendor Cash") {#Figure421}
+## Print Out DP Vendor Valas BG
+
+Ikuti langkah berikut untuk mengakses Print Out DP Vendor Valas BG:
+
+1. Buka menu **Payment and Receipt**.
+2. Klik tombol **Setting (⚙)**.
+3. Klik **Print Document Payment**.
+4. Klik **DP Vendor Valas (BG)**
+5. Klik **OK**.
+
+Berikut contoh Print Out DP Vendor Valas BG:
+
+![dp](../dp_valas_bg.png "Print Out DP Vendor Valas (BG)") {#Figure422}

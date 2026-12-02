@@ -222,7 +222,7 @@ Ikuti langkah berikut untuk membuat master data kendaraan:
 ![kendaraan](../kendaraan.png "Nama dan Nomor Polisi Kendaraan") {#Figure302}
 
 4. Masukkan kapasitas volume maksimum kendaraan pada field **Max Volume** — opsional.
-5. Masukkan kapasitas tonase  kendaraan dalam satuan kilogram (kg) — opsional.
+5. Masukkan kapasitas tonase kendaraan dalam satuan kilogram (kg) — opsional.
 6. Klik **Save**.
 
 Setiap dokumen ekspedisi akan menampilkan informasi **nama supir**, **kernet**, **nomor kendaraan**, dan **jenis kendaraan**, sehingga perusahaan dapat memantau pengiriman barang secara lengkap dan akurat.
@@ -320,14 +320,22 @@ User perlu memproses Inventory Move Delivery terlebih dahulu. Pada header Invent
 
 ![move](../vol_invendel.png "Informasi Volume di Inventory Move") {#Figure331}
 
-Setelah Inventory Move Delivery selesai diproses, user dapat melanjutkan ke proses ekspedisi.
+Selain informasi volume, pada **Inventory Move Header** juga terdapat field **Tonase (kg)** yang menampilkan total tonase dari seluruh Product pada masing-masing line. Sistem menghitung nilai tonase header berdasarkan akumulasi tonase pada setiap Move Line.
+
+![ton](../ton_header.png "Informasi Tonase di Header Inventory Move") {#Figure423}
+
+Pada **Move Line**, field **Tonase (kg)** dihitung secara otomatis berdasarkan perkalian antara **Movement Qty** dengan nilai tonase per unit yang telah dikonfigurasi pada Product Master.
+
+![ton](../ton_line.png "Informasi Tonase di Move Line") {#Figure424}
+
+Setelah proses **Inventory Move Delivery** selesai, user dapat melanjutkan ke proses **Expedition** untuk memproses pengiriman barang.
 #### Membuat Expedition
 
 User dapat membuat dokumen ekspedisi dengan langkah berikut:
 
 1. Buka menu **SIS Expedition**.
 2. Tentukan **Business Partner**.
-3. Tentukan **Supir** dan **Kernet**.
+3. Tentukan **Supir** dan **Kernet** yang bertugas. User dapat memilih lebih dari satu nama pada field **Kernet** sesuai dengan kebutuhan operasional.
 4. Tentukan **Kendaraan** yang digunakan.
 5. Masuk ke tab **Line**.
 6. Masukkan nomor **Inventory Move** yang akan diproses.
