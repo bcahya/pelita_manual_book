@@ -429,6 +429,17 @@ Ikuti langkah berikut untuk mencetak Invoice Buyer Credit Note:
 
 ![credit memo](../inv_bcn.png "Invoice Buyer Credit Note"){#Figure199}
 
+### Sales Invoice PPG
+
+Ikuti langkah berikut untuk mencetak Sales Invoice PPG:
+
+1. Buka menu **Purchase Invoice and Credit/Debit Note**.
+2. Klik tombol **Setting (⚙)**.
+3. Klik **Print Invoice**.
+4. Pilih **Sales Invoice PPG**.
+5. Klik **OK**.
+
+![invoice](../sales_invoice_ppg.png "Invoice Buyer PPG"){#Figure200}
 ## Export GL Distribution Data
 
 Export GL Distribution Data adalah proses mengekspor hasil distribusi akun (GL Distribution) yang telah diproses sistem menjadi jurnal akuntansi. Fitur ini digunakan untuk mengirimkan hasil distribusi ke sistem lain, melakukan rekonsiliasi, atau menyimpan hasil distribusi dalam format file (Excel atau CSV).
@@ -1375,3 +1386,28 @@ Ikuti langkah berikut untuk mengakses Print Out DP Vendor Valas BG:
 Berikut contoh Print Out DP Vendor Valas BG:
 
 ![dp](../dp_valas_bg.png "Print Out DP Vendor Valas (BG)") {#Figure422}
+
+## Laporan Summary Penjualan Aktual Per Toko / Area
+
+Ikuti langkah berikut untuk mengakses Laporan Summary Penjualan Aktual Per Toko / Area:
+
+1. Buka menu **SIS Report Summary Penjualan Aktual Per Toko / Area**.
+2. Tentukan **Order Date**.
+3. Tentukan **Showroom/Warehouse**.
+4. Tentukan field-field lain sesuai kebutuhan.
+5. Klik **OK**.
+
+Berikut contoh Laporan Summary Penjualan Aktual Per Toko / Area:
+
+![penjualan](../summary_penjualan.png "Laporan Summary Penjualan Aktual Per Toko / Area") {#Figure423}
+
+## Report Jobs POS Activities
+
+Report Jobs POS Activities digunakan untuk memantau dokumen **POS Order** yang belum terproses atau masih _pending_. Report ini dirangkum (_summary_) berdasarkan **warehouse**, sehingga user dapat mengetahui jumlah dokumen pending beserta warehouse asalnya. Ikuti langkah berikut untuk mengakses Report Jobs POS Activities:
+
+1. Buka menu **SIS Report Jobs POS Activities**.
+2. Klik **OK**.
+
+Berikut contoh Report Jobs POS Activities:
+
+![pos](../job_pos.png "Report Jobs POS Activities") {#Figure423}
