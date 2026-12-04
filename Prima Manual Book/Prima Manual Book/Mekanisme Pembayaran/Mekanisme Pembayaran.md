@@ -10,10 +10,10 @@ iDempiere mendukung beberapa mekanisme pembayaran, antara lain:
 - Pembayaran menggunakan valuta asing (valas)
 ## Konfigurasi Document Type
 
-### Document Type Payment Multi BP
+### Document Type Payment dan Receipt Multi BP
 
-- **Dicentang (Y)** — Pembayaran dengan document type tersebut diizinkan untuk multi BP, artinya BP Payment dan BP Invoice dapat berbeda.
-- **Tidak dicentang (N)** — Pembayaran hanya dapat dilakukan dengan BP yang sama dengan BP pada invoice. Jika BP di Payment dan Invoice berbeda, sistem otomatis memblokir transaksi tersebut.
+- **Dicentang (Y)** — Pembayaran dan penerimaan dengan document type tersebut diizinkan untuk multi BP, artinya BP Payment dan Receipt dan BP Invoice dapat berbeda.
+- **Tidak dicentang (N)** — Pembayaran hanya dapat dilakukan dengan BP yang sama dengan BP pada invoice. Jika BP di Payment and Receipt dan Invoice berbeda, sistem otomatis memblokir transaksi tersebut.
 
 Sesuaikan konfigurasi ini dengan kebutuhan operasional perusahaan.
 ### Auto Generate Bank/Cash Statement
@@ -97,6 +97,13 @@ Untuk pembayaran atas beberapa invoice, sistem mengkalkulasi total amount seluru
 
 ![calculate](../calculate_inv.png "Kalkulasi Payment atas Beberapa Invoice") {#Figure187}
 
+## AR Receipt Multi BP
+
+Fitur **Payment Multi BP** juga berlaku pada transaksi **AR Receipt**. Jika flag **Payment Multi BP** dicentang, user dapat membuat Receipt dengan Business Partner yang berbeda dari Business Partner pada Invoice.
+
+Ketika proses Allocation dilakukan, sistem akan mengalokasikan jurnal ke masing-masing Business Partner yang terkait, yaitu Business Partner pada Receipt dan Business Partner pada Invoice.
+
+Mekanisme penggunaan Multi BP pada AR Receipt sama dengan Payment Multi BP. Perbedaannya hanya terletak pada pemilihan **Document Type** yang digunakan sesuai dengan jenis transaksi Receipt.
 ## Pembayaran DP (Down Payment)
 
 **Down Payment (DP)** atau **Pre Payment** adalah pembayaran yang dilakukan kepada vendor sebelum barang atau jasa diterima maupun sebelum invoice vendor diterbitkan.

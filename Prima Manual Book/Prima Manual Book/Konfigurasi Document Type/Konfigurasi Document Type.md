@@ -69,8 +69,9 @@ Field yang perlu dikonfigurasi:
 Field yang perlu dikonfigurasi:
 
 1. **Bank Account Access** — Membatasi bank account yang dapat diproses di transaksi payment sesuai konfigurasi.
-2. **Auto Bank Statement** — Jika dicentang, saat payment di-complete sistem otomatis membuat Bank/Cash Statement. Jangan aktifkan untuk payment Kartu Fleet.
-3. **Auto Bank Statement Doc Action** — Menentukan status dokumen atas Bank Statement yang di-generate.
+2. **Payment Multi BP** — Mengizinkan receipt dilakukan dengan multi vendor — mengakomodasi kondisi di mana BP Receipt dan BP Invoice berbeda.
+3. **Auto Bank Statement** — Jika dicentang, saat payment di-complete sistem otomatis membuat Bank/Cash Statement. Jangan aktifkan untuk payment Kartu Fleet.
+4. **Auto Bank Statement Doc Action** — Menentukan status dokumen atas Bank Statement yang di-generate.
 
 ## Document Type Bank/Cash Statement
 

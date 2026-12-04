@@ -1411,3 +1411,17 @@ Report Jobs POS Activities digunakan untuk memantau dokumen **POS Order** yang b
 Berikut contoh Report Jobs POS Activities:
 
 ![pos](../job_pos.png "Report Jobs POS Activities") {#Figure423}
+
+## Report Tanda Terima & Giro
+
+Ikuti langkah berikut untuk mengakses Report Tanda Terima & Giro:
+
+1. Buka menu **SIS Export Tanda Terima & Giro**.
+2. Tentukan **Transaction Date**.
+3. Tentukan **Business Partner**.
+4. Tentukan **Bank**.
+5. Klik **OK**.
+
+Berikut contoh Report Tanda Terima & Giro:
+
+![giro](../tanda_terima.png "Report Tanda Terima dan Giro") {#Figure424}

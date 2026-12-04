@@ -232,3 +232,11 @@ Sistem otomatis meng-complete seluruh dokumen sesuai parameter yang telah ditent
 ![complete](../complete_so.png "Complete Sales Order") {#Figure351}
 
 ![complete](../so_complete.png "Sales Order Yang Ter-Complete") {#Figure352}
+
+## SIS Complete Payment and Receipt
+
+Fitur **SIS Complete Payment and Receipt** digunakan untuk meng-complete Payment and Receipt berdasarkan document type dalam jumlah banyak sekaligus, sehingga user tidak perlu meng-complete setiap dokumen satu per satu. Ikuti langkah berikut untuk menjalankan proses Complete Payment and Receipt:
+
+![complete](../complete_pay.png "SIS Complete Payment and Receipt") {#Figure353}
+
+![complete](../complete_pay2.png "Payment Yang Ter-Complete") {#Figure354}

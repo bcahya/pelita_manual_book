@@ -22,9 +22,10 @@ Stock Opname — atau dikenal sebagai **Physical Inventory** di iDempiere — ad
 
 ![create](../create_so.png "Create Inventory Count Line") {#Figure349}
 
-5. Klik **ok** untuk membuat Inventory Count Line sesuai filter yang ditentukan.
-6. Klik **SIS Generate Inventory Charge Amount** — Menghitung biaya charging jika terdapat selisih minus.
-7. Masuk ke **Inventory Count Line**, kemudian input field berikut:
+5. Jika filter **Sub Brand** dan **MClass** digunakan bersamaan, sistem  menampilkan produk yang memenuhi **kedua kriteria** tersebut, yaitu produk dengan Sub Brand dan MClass yang sama dengan yang ditentukan.
+6. Klik **ok** untuk membuat Inventory Count Line sesuai filter yang ditentukan.
+7. Klik **SIS Generate Inventory Charge Amount** — Menghitung biaya charging jika terdapat selisih minus.
+8. Masuk ke **Inventory Count Line**, kemudian input field berikut:
 - **Qty Count** — Jumlah quantity fisik hasil perhitungan aktual.
 - **Inventory Type** — Tipe charging untuk biaya yang dicatat.
 - **Attribute** — ASI pada produk _(jika ada)_.
