@@ -194,6 +194,30 @@ Jika perpindahan barang melibatkan ekspedisi, proses penerimaan hanya dapat dila
 #### Penerimaan tanpa Ekspedisi
 
 Jika perpindahan barang tidak melibatkan ekspedisi, dokumen penerimaan dapat langsung diproses setelah Inventory Move Pengiriman di-complete.
+
+### Ekspedisi dengan Rute
+
+User dapat membuat transaksi ekspedisi berdasarkan rute yang telah dikonfigurasi. Ketika user memilih rute, sistem akan otomatis membuat Expedition Line berdasarkan Inventory Move Delivery yang memiliki Warehouse tujuan sesuai dengan Warehouse tujuan pada rute tersebut.
+
+Sistem akan mengambil seluruh Inventory Move Delivery dari berbagai Warehouse asal selama Warehouse tujuannya sesuai dengan rute yang dipilih.
+
+Inventory Move yang digunakan pada Expedition Line merupakan dokumen **Inventory Move Delivery** yang melibatkan mekanisme Intransit. Dengan demikian, alur proses pengiriman barang adalah **Movement Delivery → Expedition → Movement Receipt**.
+
+Berikut langkah-langkah untuk membuat transaksi ekspedisi berdasarkan rute:
+
+1. Buka menu **SIS Expedition**.
+2. Tentukan **Document Date**.
+3. Pilih **Business Partner** yang berperan sebagai pihak ekspedisi.
+4. Pilih **Route** sesuai dengan rute pengiriman yang akan digunakan.
+5. Klik tombol **Generate Expedition Line**.
+6. Klik **OK** untuk menjalankan proses generate.
+7. Sistem akan otomatis membuat Expedition Line berdasarkan Inventory Move Delivery yang memiliki Warehouse tujuan sesuai dengan Warehouse tujuan pada rute yang dipilih. Sistem juga akan mengambil seluruh Warehouse asal yang memenuhi kriteria tersebut.
+8. Masuk ke tab **Line** untuk melihat daftar Inventory Move yang berhasil di-generate.
+9. Tentukan **Movement Qty** sesuai dengan quantity yang akan diproses dalam ekspedisi.
+10. Klik **Save**.
+11. Klik **Complete**.
+
+Setelah dokumen Expedition berstatus Complete, user dapat melanjutkan proses penerimaan barang melalui **Inventory Move Receipt** sesuai dengan alur Intransit.
 ### Informasi Tambahan Pada Ekspedisi
 
 Saat proses perpindahan barang menggunakan ekspedisi, dokumen ekspedisi memuat informasi **supir**, **kernet**, **nama kendaraan**, dan **nomor polisi kendaraan**. Informasi ini penting untuk memastikan setiap pengiriman dapat ditelusuri — termasuk siapa yang mengantarkan dan kendaraan apa yang digunakan.

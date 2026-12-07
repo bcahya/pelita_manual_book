@@ -1317,7 +1317,7 @@ Ikuti langkah berikut untuk mengakses Printout Return to Vendor:
 
 Berikut contoh Printout Retur Vendor:
 
-![hpp](../print_rtv.png "Printout Return to Vendor") {#Figure417}
+![hpp](../rtv_vendor.png "Printout Return to Vendor") {#Figure417}
 
 ## Laporan Harga Vendor Termurah (6) Bulan
 

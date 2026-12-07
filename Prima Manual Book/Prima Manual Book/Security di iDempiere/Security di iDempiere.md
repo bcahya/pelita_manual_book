@@ -59,6 +59,28 @@ Saat Role baru dibuat dengan memilih **Admin Operasional** sebagai Role Template
 - Task Access
 - Document Action Access
 - Document Status Access
+
+## Copy Role
+
+Fitur **Copy Role** digunakan untuk menyalin konfigurasi dan hak akses dari Role yang sudah ada ke Role baru. Dengan fitur ini, administrator dapat membuat Role dengan pengaturan akses yang sama tanpa perlu mengkonfigurasi ulang satu per satu.
+
+Sistem menyalin seluruh pengaturan hak akses dari Role sumber, meliputi:
+
+- **Window, Process, dan Form Access** — Hak akses Role terhadap Window, Process, dan Form yang tersedia di sistem.
+- **Table Access** — Hak akses Role terhadap tabel.
+- **SIS Report Detail Access** — Hak akses terhadap detail report SIS.
+- **Document Type Access** — Hak akses terhadap Document Type.
+- **Warehouse Access** — Hak akses terhadap Warehouse.
+
+### Langkah Copy Role
+
+1. Buka menu **Copy Role**.
+2. Tentukan **Organization**.
+3. Tentukan **Role From** (Role sumber).
+4. Tentukan **Role To** (Role tujuan).
+5. Klik **OK**.
+
+Sistem otomatis menyalin seluruh konfigurasi dari **Role From** ke **Role To**. Dengan demikian, jika hak akses beberapa Role sama, administrator tidak perlu mengkonfigurasinya satu per satu.
 ## Membuat Master Data User
 
 Buat terlebih dahulu master data User sebelum membuat Role. Setiap pengguna yang akan mengakses sistem harus memiliki akun tersendiri agar hak akses dapat dikelola secara terpisah.

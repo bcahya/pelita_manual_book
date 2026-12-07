@@ -691,3 +691,17 @@ Jika user belum mengisi Project, sistem akan menampilkan validasi sehingga dokum
 Sebaliknya, apabila field Project pada Document Type tidak dicentang, maka field Project pada header Purchase Order tetap bersifat opsional.
 
 ![project](../error_po_project.png "Apabila Project Belum di Konfigurasi") {#Figure388}
+
+## Open Closed PO
+
+Fitur **Open PO** pada iDempiere digunakan untuk membuka kembali Purchase Order (PO) yang memiliki status **Closed**. Fitur ini memungkinkan user mengaktifkan kembali PO yang sebelumnya telah ditutup agar dapat digunakan dan diproses kembali sesuai kebutuhan. Button **Open PO** tersedia pada bagian PO Header dan hanya akan muncul ketika dokumen PO berstatus **Closed**.
+
+Berikut langkah-langkah untuk membuka kembali PO:
+
+1. Buka menu **Purchase Order**.
+2. Cari dan pilih PO yang memiliki status **Closed**.
+3. Buka dokumen PO tersebut.
+4. Pada PO Header, klik button **Open PO** untuk menjalankan proses pembukaan kembali.
+5. Setelah proses berhasil, status PO akan berubah dari **Closed** menjadi **Completed**.
+
+Setelah proses Open PO berhasil, user dapat menggunakan kembali PO tersebut untuk kebutuhan transaksi sesuai dengan kondisi dan ketentuan yang berlaku.
