@@ -72,6 +72,7 @@ Pada window Generate PO From Requisition, sistem menampilkan informasi Qty dan A
 - Applied Qty menunjukkan jumlah product dalam UOM yang digunakan pada proses purchasing, baik UOM Base maupun UOM Conversion.
 - Jika user menggunakan UOM Conversion, nilai Applied Qty mengikuti quantity dalam UOM Conversion yang digunakan pada purchasing.
 - Production Order Planning — Informasi nomor Production Order Planning atas requisition.
+- Warehouse — Menentukan Warehouse tujuan pada transaksi Requisition. User dapat menggunakan field ini untuk memfilter data Requisition berdasarkan Warehouse yang dipilih.
 
 Dengan demikian, Qty menjadi acuan jumlah product dalam UOM Base, sedangkan Applied Qty menunjukkan quantity yang digunakan pada transaksi Purchase Order sesuai UOM purchasing.
 

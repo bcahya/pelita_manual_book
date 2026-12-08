@@ -513,7 +513,7 @@ Data pada Buku Besar Pembantu bersumber dari tabel akuntansi (_Fact_Acct_) yang 
 
 Berikut contoh hasil export Buku Besar Pembantu:
 
-![report](../bb_pembantu.png "Laporan Buku Besar Pembantu") {#Figure181}
+![report](../buku_besar_pembantu.png "Laporan Buku Besar Pembantu") {#Figure181}
 
 Informasi yang Ditampilkan pada Hasil Export
 
