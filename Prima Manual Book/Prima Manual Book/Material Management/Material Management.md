@@ -85,6 +85,28 @@ User melakukan final stock opname setiap bulan. Data quantity stok fisik diimpor
 4. Klik **Document Action**, lalu pilih **Prepare**.
 
 Setelah **Prepare** dijalankan, sistem otomatis men-generate produk yang sebelumnya tidak ada di Inventory Count Line. Sistem memuat produk yang memiliki **Summary M_Transaction tidak sama dengan 0** dan flag **SIS_PIIsBulanan = Y**.
+
+##### Blocking Transaksi Final Stock Opname Bulanan
+
+Setelah proses Stock Opname bulanan dilakukan, sistem akan membatasi transaksi yang memengaruhi pergerakan persediaan untuk Product yang telah diproses dalam Stock Opname tersebut. Transaksi dengan tanggal dokumen yang lebih kecil atau sama dengan tanggal Stock Opname terakhir (**Last Stock Opname**) tidak dapat diproses. Pembatasan ini bertujuan untuk menjaga kesesuaian saldo persediaan setelah proses Stock Opname.
+
+Jenis transaksi yang terkena pembatasan meliputi:
+
+- **Inventory Move**
+- **Material Receipt**
+- **Production**
+- **Inventory Decrease/Increase**
+- **Project Issue**
+
+Apabila user mencoba memproses salah satu transaksi tersebut dengan tanggal dokumen yang lebih kecil atau sama dengan tanggal Last Stock Opname, sistem akan memblokir proses transaksi dan menampilkan notifikasi error.
+
+Berikut contoh blocking transaksi ketika user mencoba memproses transaksi dengan tanggal dokumen sebelum atau sama dengan tanggal Stock Opname terakhir.
+
+![so](../error_so.png "Validasi Transaksi dengan Final Stock Opname") {#Figure432}
+
+
+> **Catatan:** Validasi blocking transaksi ini hanya berlaku untuk dokumen **Physical Inventory** dengan **Document Type PI** dan periode Stock Opname bulanan. Sistem menggunakan tanggal Physical Inventory terakhir sebagai acuan untuk membatasi transaksi pergerakan persediaan.
+
 ## Adjustment Plus dan Minus
 
 Untuk mencatat penggunaan persediaan atau melakukan adjustment plus/minus tanpa melalui proses penjualan, gunakan fitur **Inventory Decrease/Increase**.

@@ -303,7 +303,7 @@ Digunakan untuk mencetak dokumen DP yang mencakup lebih dari satu vendor dalam s
 - **Memantau status posting jurnal** — Mengetahui apakah dokumen sudah berhasil diposting (_Posted = Yes_) atau belum (_Posted = No_).
 - **Mendeteksi kegagalan posting** — Mengidentifikasi dokumen yang gagal diposting akibat kesalahan konfigurasi, seperti akun belum tersedia, periode sudah tutup, atau costing belum terbentuk, sehingga dapat segera ditindaklanjuti.
 - **Rekonsiliasi transaksi dengan General Ledger** — Memastikan seluruh transaksi operasional telah menghasilkan jurnal di GL dan membantu proses _closing_ bulanan agar tidak ada transaksi yang terlewat.
-### Langkah Akses Report Print Journal Status
+### Export Print Journal Status
 
 1. Buka menu **SIS Export Print Journal Status**.
 2. Input parameter berikut sesuai kebutuhan:
@@ -317,6 +317,23 @@ Digunakan untuk mencetak dokumen DP yang mencakup lebih dari satu vendor dalam s
 3. Klik **Start**.
 
 Sistem menampilkan pop-up hasil export dalam format **Excel**. Klik dokumen tersebut untuk mengunduhnya.
+
+![journal](../export_print.png "Export Print Journal Status") {#Figure430}
+### Print Journal Status
+
+1. Buka menu **SIS Print Journal Status**.
+2. Input parameter berikut sesuai kebutuhan:
+- **Periode** — Tanggal transaksi.
+- **Posted** — Pilih jika ingin menampilkan jurnal yang sudah ter-posting.
+- **Posting Error** — Pilih jika ingin menampilkan jurnal yang gagal diposting.
+- **Processing** — Status proses dokumen.
+
+3. Klik **Start**.
+
+Sistem menampilkan hasil export dalam bentuk **preview**. User tetap dapat mengunduh hasil export tersebut dalam format **PDF**.
+
+![journal](../print_journal.png "Print Journal Status") {#Figure431}
+
 
 > Jika hanya **Date Acct** yang diisi, sistem menampilkan seluruh jurnal — baik yang sudah ter-posting maupun yang belum — pada hasil export.
 
@@ -1425,3 +1442,17 @@ Ikuti langkah berikut untuk mengakses Report Tanda Terima & Giro:
 Berikut contoh Report Tanda Terima & Giro:
 
 ![giro](../tanda_terima.png "Report Tanda Terima dan Giro") {#Figure424}
+
+## Report Cross Check Selisih Rekening Koran
+
+Ikuti langkah berikut untuk mengakses Report Cross Check Selisih Rekening Koran:
+
+1. Buka menu **SIS Report Cross Check Selisih Rekening Koran**.
+2. Tentukan **Period**.
+3. Tentukan **Organization**.
+4. Tentukan **Account Element** dan **Account Element 2**.
+5. Klik **OK**.
+
+Berikut contoh Report Cross Check Selisih Rekening Koran:
+
+![rek](../selisih_rek_koran.png "Report Cross Check Selisih Rekening Koran") {#Figure425}

@@ -176,3 +176,34 @@ Contoh:
 Karena seluruh artikel memiliki Warehouse From dan Warehouse To yang sama, sistem menghasilkan **satu dokumen Inventory Move** dengan tiga line — masing-masing quantity mengikuti kebutuhan artikel tersebut.
 
 Jika konsolidasi movement tidak dikonfigurasi, setiap artikel akan memiliki dokumen Inventory Move tersendiri as existing saat ini meskipun locator asal dan tujuannya sama.
+
+## Allowance Movement POP
+
+Pada proses **Production Order Planning (POP)**, sistem akan membuat Inventory Move berdasarkan routing masing-masing Product, mulai dari kebutuhan bahan baku, WIP, hingga Finished Good.
+
+POP memiliki konfigurasi **Allowance** yang digunakan untuk memberikan toleransi kelebihan quantity pada proses Production dan Movement. Dengan konfigurasi ini, user dapat memproses Movement Qty melebihi Target Qty selama masih berada dalam batas Allowance yang telah ditentukan.
+
+Konfigurasi Movement Allowance dilakukan melalui menu **Document Type** pada Document Type Manufacturing Order.
+
+Berikut langkah-langkah untuk mengonfigurasi Movement Allowance:
+
+1. Buka menu **Document Type**.
+2. Pilih Document Type **Manufacturing Order** yang akan dikonfigurasi.
+3. Pada field **POP Movement Allowance (%)**, masukkan nilai persentase allowance.
+
+![move](../allow_move.png "Konfigurasi Movement Allowance") {#Figure424}
+
+4. Klik **Save**.
+
+### Mekanisme Movement Allowance
+
+Setelah Movement Allowance dikonfigurasi, sistem akan mengizinkan user memproses Movement Qty melebihi Target Qty selama tidak melampaui batas allowance yang ditentukan. Ketentuan penggunaan Movement Allowance adalah sebagai berikut:
+
+- User dapat memproses Movement Qty melebihi Target Qty selama masih dalam batas allowance.
+- Jika Movement Qty yang diproses melebihi batas allowance, sistem akan memblokir transaksi dan menampilkan informasi mengenai **Available Qty** yang masih dapat diproses.
+- Ketentuan allowance berlaku untuk Inventory Move hasil Generate POP maupun Inventory Move yang dibuat secara manual selama memiliki relasi dengan Manufacturing Order (MO) dan POP.
+- Jika quantity yang diproses sudah memenuhi batas Target Qty beserta allowance yang diizinkan, sistem tidak akan mengizinkan penambahan Movement Qty kembali.
+
+![move](../block_move.png "Validasi Movement") {#Figure425}
+
+Dengan demikian, konfigurasi Movement Allowance memberikan toleransi kelebihan quantity dalam proses movement tanpa melampaui batas yang telah ditentukan pada Document Type Manufacturing Order.

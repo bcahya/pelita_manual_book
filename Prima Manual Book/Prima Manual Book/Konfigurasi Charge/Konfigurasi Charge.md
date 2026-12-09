@@ -67,3 +67,24 @@ Pastikan charge yang digunakan memiliki akun dengan **Document Controlled tidak 
 Validasi **Document Controlled** pada akun charge berlaku untuk **AP Invoice** maupun **AR Invoice** yang Document Type-nya dikonfigurasi dengan field **Manual** dicentang, yang berarti invoice tersebut boleh dibuat secara manual.
 
 Jika field **Manual** pada Document Type **tidak dicentang**, invoice yang menggunakan charge dengan akun **Document Controlled** dicentang tetap dapat diproses.
+
+## Update Nama Charge
+
+Fitur **SIS Update Charge Name** digunakan untuk memperbarui nama pada master data Charge agar sesuai dengan nama yang tercantum pada masing-masing Charge Account.
+
+Sistem akan memperbarui nama Charge berdasarkan nama pada Charge Account terkait. Namun, jika sudah terdapat Charge lain dengan nama yang sama, sistem tidak akan melakukan update pada Charge tersebut.
+
+Berikut langkah-langkah untuk memperbarui nama Charge:
+
+1. Buka menu **SIS Update Charge Name**.
+2. Tentukan Charge yang akan diproses.
+
+![charge](../filter_charge.png "Parameter Update Charge Name") {#Figure434}
+
+3. Klik **OK**.
+
+![charge](../success_charge.png "Update Charge Name") {#Figure435}
+
+Sistem akan otomatis memperbarui nama Charge sesuai dengan nama pada masing-masing Charge Account. Charge yang memiliki nama duplikat tidak akan diperbarui.
+
+![charge](../charge_2.png "Update Charge Name") {#Figure436}
