@@ -179,7 +179,7 @@ Lakukan Allocation untuk mengalokasikan Pre Payment ke invoice yang akan diprose
 
 1. Buka menu **Payment Allocation**.
 2. Tentukan **Business Partner**.
-3. Tentukan **Payment** yang akan diproses.
+3. Tentukan **Payment** yang akan diproses. Sistem juga akan menampilkan informasi **BG Number** pada window tersebut sebagai referensi transaksi.
 4. Tentukan **invoice** yang akan diproses atas payment tersebut.
 5. Pada kolom **Applied Invoice**, input nilai sesuai nominal pada payment.
 6. Field **Trade Discount** tidak perlu diinput. Field ini bersifat _read-only_ dan terisi otomatis oleh sistem.

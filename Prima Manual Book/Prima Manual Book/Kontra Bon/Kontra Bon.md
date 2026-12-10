@@ -71,7 +71,7 @@ Mekanisme ini memastikan sistem dapat merepresentasikan kondisi aktual proses ad
 2. Proses **Material Receipt** dari PO yang telah dibuat.
 3. Proses **Invoice** dari Material Receipt yang telah diproses.
 4. Buka menu **SIS Kontra Bon**.
-5. Tentukan **Document Type** — pilih **Kontra Bon PO Lengkap**.
+5. Tentukan **Document Type**.
 6. Tentukan **Document Date**.
 7. Tentukan **Business Partner**.
 8. Klik **Generate Kontra Bon Line**.
@@ -118,7 +118,7 @@ Berikut contoh jurnal alokasi atas Invoice Credit Memo tersebut:
 10. Klik **Save**.
 11. Klik **Complete**.
 12. Buka menu **SIS Kontra Bon**.
-13. Tentukan **Document Type** — pilih **Kontra Bon Non PO** atau **PO Invoice**.
+13. Tentukan **Document Type**.
 14. Tentukan **Document Date**.
 15. Tentukan **Business Partner**.
 16. Klik **Generate Kontra Bon Line**.

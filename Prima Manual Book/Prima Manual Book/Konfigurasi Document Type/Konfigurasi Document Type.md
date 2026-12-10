@@ -113,7 +113,7 @@ Field yang perlu dikonfigurasi:
 2. **Auto Create Back Order** — Jika dicentang, sistem otomatis membuat dokumen baru untuk sisa pesanan yang belum terpenuhi.
 ## Document Type SIS Expedition
 
-Tidak ada konfigurasi khusus yang diperlukan. Isi field-field pada header sesuai kebutuhan operasional.
+Tidak diperlukan konfigurasi khusus. Isi field-field pada header sesuai kebutuhan operasional, dan pada field **Document Base Type** pilih **SIS Expedition**.
 ## Document Type SIS Kontra Bon
 
 Field yang perlu dikonfigurasi:
@@ -134,7 +134,7 @@ Field yang perlu dikonfigurasi:
 5. **ASP. Charge** — Menentukan charge atas aset yang dilakukan split.
 ## Document Type SIS Asset Addition
 
-Tidak ada konfigurasi khusus yang diperlukan. Isi field-field pada header sesuai kebutuhan operasional.
+Tidak diperlukan konfigurasi khusus. Isi field-field pada header sesuai kebutuhan operasional, dan pada field **Document Base Type** pilih **SIS Asset Addition**.
 
 ## Document Type Sales Order
 
@@ -229,4 +229,4 @@ Sebagai contoh, jika nilai Maximum Back Dated Days diatur menjadi 3 hari, transa
 
 ## Document Type SIS Invoice Mirror
 
-Tidak ada konfigurasi khusus yang diperlukan. Isi field-field pada header sesuai kebutuhan operasional.
+Tidak diperlukan konfigurasi khusus. Isi field-field pada header sesuai kebutuhan operasional, dan pada field **Document Base Type** pilih **SIS Invoice Mirror**.

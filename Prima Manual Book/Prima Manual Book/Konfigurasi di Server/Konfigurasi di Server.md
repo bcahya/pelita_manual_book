@@ -60,6 +60,8 @@ Konfigurasi berikut dilakukan pada tenant **PT Sebastian Citra Indonesia** dan *
 | SIS_USING_DOCTYPE_MANUAL_ASI                        | Y                                                                                                                                 | Client              |
 | SIS_WAITING_QUEUE_DOCNO_SEC                         | 5                                                                                                                                 | Client              |
 | SIS_CLEAN_UP_MT940_DAYS                             | Jumlah hari yang menentukan batas usia data MT940 yang akan dihapus, sesuai kebijakan perusahaan                                  | Client              |
+| SIS_AUTO_GENERATE_POP_BOM_MO_FOR_CMT                | Y                                                                                                                                 | Client              |
+| SIS_DOCTYPE_PO_POP_ID                               | C_DocType_ID                                                                                                                      | Client              |
 
 
 ## Scheduler
