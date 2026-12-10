@@ -5,6 +5,8 @@
 
 .container fullwidth:{yes} margin:{0} !(100%)[Cover](cover.png)
 
+.pagebreak
+
 .docauthors
   - Awanda
 
@@ -26,7 +28,11 @@
   - tables: 1.1
 
 .captionposition {bottom} tables:{bottom}
-.tableofcontents maxdepth:{4}
+
+.resetpagenumber start:{1}
+.formatpagenumber {i}
+
+.tableofcontents maxdepth:{4} breakpage:{no}
 
 .css { h1 { font-size: 1.5em; margin-bottom:0.4em;} h2 { font-size: 1.25em; margin-top: 0.8em; margin-bottom:0.5em; } h3 { font-size: 1.1em; margin-top: 0.8em; margin-bottom:0.5em; } p { margin-top:0.5em; margin-bottom:0.5em;}}
 
