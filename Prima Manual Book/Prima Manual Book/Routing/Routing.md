@@ -123,6 +123,24 @@ Saat dilakukan **Inventory Move**, sistem otomatis memeriksa kapasitas dan allow
 - Jika kapasitas sudah penuh dan melebihi allowance — Sistem menampilkan pesan error bahwa locator sudah over kapasitas dan Inventory Move tidak dapat diproses.
 
 Dengan mekanisme ini, user dapat memastikan setiap locator tidak melebihi kapasitas yang telah ditentukan.
+
+### Konfigurasi Alamat Warehouse (Outlet)
+
+Setiap Warehouse atau Outlet perlu memiliki informasi alamat yang sesuai dengan lokasi operasionalnya. Informasi ini digunakan sebagai identitas lokasi Warehouse atau Outlet dalam sistem. Berikut langkah-langkah untuk mengonfigurasi alamat pada Warehouse atau Outlet:
+
+1. Buka menu **Warehouse and Locator**.
+2. Pilih Warehouse atau Outlet yang akan dikonfigurasi.
+3. Klik field **Address** untuk membuka detail alamat.
+4. Masukkan detail alamat pada field **Address 1**.
+5. Pilih **City** sesuai dengan lokasi Warehouse atau Outlet.
+6. Masukkan kode pos pada field **ZIP**.
+7. Pilih **Country** sesuai dengan negara lokasi.
+8. Masukkan nama kecamatan apabila diperlukan (opsional).
+9. Masukkan nama kelurahan apabila diperlukan (opsional).
+10. Klik **OK**.
+11. Klik **Save**.
+
+> **Catatan:** Pengisian kecamatan dan kelurahan bersifat opsional dan dapat disesuaikan dengan kebutuhan data alamat masing-masing Warehouse atau Outlet.
 ## Jenis Routing Action
  
 Routing memiliki beberapa jenis action yang digunakan untuk menentukan alur perpindahan barang.

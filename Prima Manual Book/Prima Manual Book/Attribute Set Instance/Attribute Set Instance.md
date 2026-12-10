@@ -36,6 +36,19 @@ Fitur **Exclude** digunakan untuk memberikan pengecualian pada tabel tertentu te
 Saat membuat Attribute Set, sistem otomatis membuat tabel yang ada di tab **Exclude**, sehingga user tidak perlu mengkonfigurasi setiap tabel secara manual
 
   ![Exclude](../exclude_asi.png "Exclude") {#Figure76}
+
+### Update Exclude pada Attribute Set
+
+Jika master data Attribute Set sudah tersedia tetapi konfigurasi **Exclude** belum terbentuk, user dapat memperbarui konfigurasi tersebut melalui proses **SIS Create Attribute Set Exclude**.
+
+Berikut langkah-langkah untuk memperbarui konfigurasi Exclude pada Attribute Set:
+
+1. Buka menu **SIS Create Attribute Set Exclude**.
+2. Pilih **Attribute Set** yang akan diproses.
+3. Klik **OK**.
+
+Sistem akan otomatis membuat atau memperbarui konfigurasi **Exclude** pada tab Exclude sesuai dengan Attribute Set yang dipilih.
+
 ### Setup Attribute Set Instance di Produk
 
 1. Buka Menu Product

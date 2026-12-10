@@ -303,7 +303,7 @@ Digunakan untuk mencetak dokumen DP yang mencakup lebih dari satu vendor dalam s
 - **Memantau status posting jurnal** — Mengetahui apakah dokumen sudah berhasil diposting (_Posted = Yes_) atau belum (_Posted = No_).
 - **Mendeteksi kegagalan posting** — Mengidentifikasi dokumen yang gagal diposting akibat kesalahan konfigurasi, seperti akun belum tersedia, periode sudah tutup, atau costing belum terbentuk, sehingga dapat segera ditindaklanjuti.
 - **Rekonsiliasi transaksi dengan General Ledger** — Memastikan seluruh transaksi operasional telah menghasilkan jurnal di GL dan membantu proses _closing_ bulanan agar tidak ada transaksi yang terlewat.
-### Langkah Akses Report Print Journal Status
+### Export Print Journal Status
 
 1. Buka menu **SIS Export Print Journal Status**.
 2. Input parameter berikut sesuai kebutuhan:
@@ -317,6 +317,23 @@ Digunakan untuk mencetak dokumen DP yang mencakup lebih dari satu vendor dalam s
 3. Klik **Start**.
 
 Sistem menampilkan pop-up hasil export dalam format **Excel**. Klik dokumen tersebut untuk mengunduhnya.
+
+![journal](../export_print.png "Export Print Journal Status") {#Figure430}
+### Print Journal Status
+
+1. Buka menu **SIS Print Journal Status**.
+2. Input parameter berikut sesuai kebutuhan:
+- **Periode** — Tanggal transaksi.
+- **Posted** — Pilih jika ingin menampilkan jurnal yang sudah ter-posting.
+- **Posting Error** — Pilih jika ingin menampilkan jurnal yang gagal diposting.
+- **Processing** — Status proses dokumen.
+
+3. Klik **Start**.
+
+Sistem menampilkan hasil export dalam bentuk **preview**. User tetap dapat mengunduh hasil export tersebut dalam format **PDF**.
+
+![journal](../print_journal.png "Print Journal Status") {#Figure431}
+
 
 > Jika hanya **Date Acct** yang diisi, sistem menampilkan seluruh jurnal — baik yang sudah ter-posting maupun yang belum — pada hasil export.
 
@@ -429,6 +446,17 @@ Ikuti langkah berikut untuk mencetak Invoice Buyer Credit Note:
 
 ![credit memo](../inv_bcn.png "Invoice Buyer Credit Note"){#Figure199}
 
+### Sales Invoice PPG
+
+Ikuti langkah berikut untuk mencetak Sales Invoice PPG:
+
+1. Buka menu **Purchase Invoice and Credit/Debit Note**.
+2. Klik tombol **Setting (⚙)**.
+3. Klik **Print Invoice**.
+4. Pilih **Sales Invoice PPG**.
+5. Klik **OK**.
+
+![invoice](../sales_invoice_ppg.png "Invoice Buyer PPG"){#Figure200}
 ## Export GL Distribution Data
 
 Export GL Distribution Data adalah proses mengekspor hasil distribusi akun (GL Distribution) yang telah diproses sistem menjadi jurnal akuntansi. Fitur ini digunakan untuk mengirimkan hasil distribusi ke sistem lain, melakukan rekonsiliasi, atau menyimpan hasil distribusi dalam format file (Excel atau CSV).
@@ -502,7 +530,7 @@ Data pada Buku Besar Pembantu bersumber dari tabel akuntansi (_Fact_Acct_) yang 
 
 Berikut contoh hasil export Buku Besar Pembantu:
 
-![report](../bb_pembantu.png "Laporan Buku Besar Pembantu") {#Figure181}
+![report](../buku_besar_pembantu.png "Laporan Buku Besar Pembantu") {#Figure181}
 
 Informasi yang Ditampilkan pada Hasil Export
 
@@ -1306,7 +1334,7 @@ Ikuti langkah berikut untuk mengakses Printout Return to Vendor:
 
 Berikut contoh Printout Retur Vendor:
 
-![hpp](../print_rtv.png "Printout Return to Vendor") {#Figure417}
+![hpp](../rtv_vendor.png "Printout Return to Vendor") {#Figure417}
 
 ## Laporan Harga Vendor Termurah (6) Bulan
 
@@ -1321,3 +1349,110 @@ Ikuti langkah berikut untuk mengakses Laporan Harga Vendor Termurah:
 Berikut contoh Laporan Harga Vendor Termurah:
 
 ![harga](../harga_termurah.png "Laporan Harga Vendor Termurah") {#Figure418}
+
+## Export Print Journal Status
+
+Ikuti langkah berikut untuk mengakses Export Print Journal Status:
+
+1. Buka menu **SIS Export Print Journal Status**.
+2. Tentukan **Periode** yang akan dicek.
+3. Tentukan **Status Jurnal** yang akan dicek.
+4. Klik **OK**.
+
+Berikut contoh Export Print Journal Status:
+
+![jurnal](../print_jurnal.png "Export Print Journal Status") {#Figure419}
+
+## Export Transaksi Bank Detail
+
+Ikuti langkah berikut untuk mengakses Export Transaksi Bank Detail:
+
+1. Buka menu **SIS Export Export Transaksi Bank Detail**.
+2. Tentukan **Accounting Date**.
+3. Tentukan **Bank**.
+4. Tentukan **Bank Account** yang akan dicek.
+5. Klik **OK**.
+
+Berikut contoh Export Transaksi Bank Detail:
+
+![jurnal](../trx_bank_detail.png "Export Transaksi Bank Detail") {#Figure420}
+
+## Print Out DP Vendor Cash
+
+Ikuti langkah berikut untuk mengakses Print Out DP  Vendor Cash:
+
+1. Buka menu **Payment and Receipt**.
+2. Klik tombol **Setting (⚙)**.
+3. Klik **Print Document Payment**.
+4. Klik **DP Vendor Cash**
+5. Klik **OK**.
+
+Berikut contoh Print Out DP  Vendor Cash:
+
+![dp](../dp_cash.png "Print Out DP Vendor Cash") {#Figure421}
+## Print Out DP Vendor Valas BG
+
+Ikuti langkah berikut untuk mengakses Print Out DP Vendor Valas BG:
+
+1. Buka menu **Payment and Receipt**.
+2. Klik tombol **Setting (⚙)**.
+3. Klik **Print Document Payment**.
+4. Klik **DP Vendor Valas (BG)**
+5. Klik **OK**.
+
+Berikut contoh Print Out DP Vendor Valas BG:
+
+![dp](../dp_valas_bg.png "Print Out DP Vendor Valas (BG)") {#Figure422}
+
+## Laporan Summary Penjualan Aktual Per Toko / Area
+
+Ikuti langkah berikut untuk mengakses Laporan Summary Penjualan Aktual Per Toko / Area:
+
+1. Buka menu **SIS Report Summary Penjualan Aktual Per Toko / Area**.
+2. Tentukan **Order Date**.
+3. Tentukan **Showroom/Warehouse**.
+4. Tentukan field-field lain sesuai kebutuhan.
+5. Klik **OK**.
+
+Berikut contoh Laporan Summary Penjualan Aktual Per Toko / Area:
+
+![penjualan](../summary_penjualan.png "Laporan Summary Penjualan Aktual Per Toko / Area") {#Figure423}
+
+## Report Jobs POS Activities
+
+Report Jobs POS Activities digunakan untuk memantau dokumen **POS Order** yang belum terproses atau masih _pending_. Report ini dirangkum (_summary_) berdasarkan **warehouse**, sehingga user dapat mengetahui jumlah dokumen pending beserta warehouse asalnya. Ikuti langkah berikut untuk mengakses Report Jobs POS Activities:
+
+1. Buka menu **SIS Report Jobs POS Activities**.
+2. Klik **OK**.
+
+Berikut contoh Report Jobs POS Activities:
+
+![pos](../job_pos.png "Report Jobs POS Activities") {#Figure423}
+
+## Report Tanda Terima & Giro
+
+Ikuti langkah berikut untuk mengakses Report Tanda Terima & Giro:
+
+1. Buka menu **SIS Export Tanda Terima & Giro**.
+2. Tentukan **Transaction Date**.
+3. Tentukan **Business Partner**.
+4. Tentukan **Bank**.
+5. Klik **OK**.
+
+Berikut contoh Report Tanda Terima & Giro:
+
+![giro](../tanda_terima.png "Report Tanda Terima dan Giro") {#Figure424}
+
+## Report Cross Check Selisih Rekening Koran
+
+Ikuti langkah berikut untuk mengakses Report Cross Check Selisih Rekening Koran:
+
+1. Buka menu **SIS Report Cross Check Selisih Rekening Koran**.
+2. Tentukan **Period**.
+3. Tentukan **Organization**.
+4. Tentukan **Account Element** dan **Account Element 2**.
+5. Klik **OK**.
+
+Berikut contoh Report Cross Check Selisih Rekening Koran:
+
+![rek](../selisih_rek_koran.png "Report Cross Check Selisih Rekening Koran") {#Figure425}

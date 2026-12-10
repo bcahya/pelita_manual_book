@@ -247,7 +247,6 @@ Ikuti langkah berikut untuk mengkonfigurasi Attribute Set di product:
 ### Mekanisme Production
 
 Produksi dapat dilakukan per batch (dengan ASI) maupun tanpa batch (non ASI). Berikut dua mekanisme yang tersedia:
-
 #### Production dengan ASI
 
 1. Buka menu **Production Order Planning**.
@@ -381,6 +380,22 @@ Sistem akan membuat dokumen Production berdasarkan Qty Produce dan Total Batch y
 
 ![prod](../prod_des.png "Production") {#Figure378}
 
+### Production PPG Berdasarkan Movement
+
+Pada Primajaya Pantes Garment (PPG), proses Production memiliki mekanisme khusus, yaitu perhitungan pemakaian bahan baku berdasarkan quantity bahan yang telah diproses melalui Inventory Move dan proporsi quantity Production.
+
+Jika quantity bahan baku yang dipindahkan melalui Movement melebihi Target Qty tetapi masih dalam batas Allowance, sistem akan menyesuaikan perhitungan pemakaian bahan baku pada proses Production berdasarkan quantity Movement tersebut.
+
+#### Implementasi Production
+
+Terdapat rencana Production sebanyak **30 pcs** dengan kebutuhan bahan baku berdasarkan BOM sebesar **60 pcs**. Namun, pada proses Movement bahan baku, quantity yang diproses adalah **66 pcs** karena masih berada dalam batas Allowance.
+
+Selanjutnya, Production dilakukan dalam dua batch dengan pembagian sebagai berikut:
+
+- **Production MO 1:** Production sebanyak 10 pcs dari total target 30 pcs. Sistem menghitung kebutuhan bahan baku sebesar 11 pcs berdasarkan proporsi Movement. Hasil Production tetap sebanyak 10 pcs sesuai dengan quantity yang direncanakan.
+- **Production MO 2:** Production sebanyak 20 pcs dari total target 30 pcs. Sistem menghitung kebutuhan bahan baku sebesar 22 pcs berdasarkan proporsi Movement. Hasil Production sebanyak 22 pcs karena masih berada dalam batas Allowance Production.
+
+Dengan mekanisme ini, sistem menyesuaikan pemakaian bahan baku berdasarkan proporsi Movement yang telah diproses, sehingga perhitungan kebutuhan bahan baku tetap mengikuti realisasi pergerakan persediaan dan ketentuan Allowance yang berlaku.
 ## Event Marketing
 
 Saat membuat Production Order Planning (POP), perusahaan menentukan **Event Marketing** yang menjadi target produksi tersebut — misalnya Natal, Imlek, Lebaran, atau Liburan. Dengan demikian, setiap POP dapat dikaitkan dengan event yang dituju, dan POP untuk setiap event akan berbeda-beda.

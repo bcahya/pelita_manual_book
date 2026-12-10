@@ -95,9 +95,10 @@ Setelah Document Type dikonfigurasi, ikuti langkah berikut:
 9. Klik kolom **Attribute Set Instance**.
 10. Klik **Select Existing Record**.
 11. Pilih **ASI** yang akan dijual.
-12. Klik **OK**.
-13. Klik **Save**.
-14. Klik **Complete** pada dokumen.
+12. Sistem otomatis mengisi field **Qty ASI** berdasarkan nilai **Movement Qty** dari masing-masing ASI. Field ini menampilkan total quantity dari seluruh ASI yang terkait dengan Order Line tersebut.
+13. Klik **OK**.
+14. Klik **Save**.
+15. Klik **Complete** pada dokumen.
 
 Informasi ASI otomatis tersalin ke **Shipment**, sehingga user tidak perlu menentukan ASI kembali saat proses Shipment.
 ## Proses Shipment

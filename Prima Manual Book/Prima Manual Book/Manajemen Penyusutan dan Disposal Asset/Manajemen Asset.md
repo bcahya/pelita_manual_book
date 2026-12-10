@@ -84,8 +84,15 @@ Disposal asset dapat dilakukan melalui dua mekanisme:
 
 ![Internal Use](../IU_asset.png "Penyusutan dengan Internal Use") {#Figure50}
 
-Setelah proses disposal melalui Internal Use selesai, sistem otomatis memperbarui status disposal pada data aset dan men-generate dokumen pendukung berikut:
+4. Masuk ke tab **Attribute**.
+5. Klik **Attribute Set Instance**.
+6. Klik **Select Existing Record**.
+7. Pilih **nomor ASI** yang akan diproses.
+8. Klik **OK**.
+9. Tentukan **Movement Qty**.
+10. Klik **Save**.
 
+Setelah proses disposal melalui Internal Use selesai, sistem otomatis memperbarui status disposal pada data aset dan men-generate dokumen pendukung berikut:
 #### Jurnal Disposal
 
 Jurnal disposal aset bertujuan untuk menghapus nilai aset dan akumulasi penyusutannya dari pembukuan, serta mencatat laba atau rugi atas pelepasan aset tersebut.

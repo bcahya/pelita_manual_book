@@ -72,6 +72,7 @@ Pada window Generate PO From Requisition, sistem menampilkan informasi Qty dan A
 - Applied Qty menunjukkan jumlah product dalam UOM yang digunakan pada proses purchasing, baik UOM Base maupun UOM Conversion.
 - Jika user menggunakan UOM Conversion, nilai Applied Qty mengikuti quantity dalam UOM Conversion yang digunakan pada purchasing.
 - Production Order Planning — Informasi nomor Production Order Planning atas requisition.
+- Warehouse — Menentukan Warehouse tujuan pada transaksi Requisition. User dapat menggunakan field ini untuk memfilter data Requisition berdasarkan Warehouse yang dipilih.
 
 Dengan demikian, Qty menjadi acuan jumlah product dalam UOM Base, sedangkan Applied Qty menunjukkan quantity yang digunakan pada transaksi Purchase Order sesuai UOM purchasing.
 
@@ -691,3 +692,17 @@ Jika user belum mengisi Project, sistem akan menampilkan validasi sehingga dokum
 Sebaliknya, apabila field Project pada Document Type tidak dicentang, maka field Project pada header Purchase Order tetap bersifat opsional.
 
 ![project](../error_po_project.png "Apabila Project Belum di Konfigurasi") {#Figure388}
+
+## Open Closed PO
+
+Fitur **Open PO** pada iDempiere digunakan untuk membuka kembali Purchase Order (PO) yang memiliki status **Closed**. Fitur ini memungkinkan user mengaktifkan kembali PO yang sebelumnya telah ditutup agar dapat digunakan dan diproses kembali sesuai kebutuhan. Button **Open PO** tersedia pada bagian PO Header dan hanya akan muncul ketika dokumen PO berstatus **Closed**.
+
+Berikut langkah-langkah untuk membuka kembali PO:
+
+1. Buka menu **Purchase Order**.
+2. Cari dan pilih PO yang memiliki status **Closed**.
+3. Buka dokumen PO tersebut.
+4. Pada PO Header, klik button **Open PO** untuk menjalankan proses pembukaan kembali.
+5. Setelah proses berhasil, status PO akan berubah dari **Closed** menjadi **Completed**.
+
+Setelah proses Open PO berhasil, user dapat menggunakan kembali PO tersebut untuk kebutuhan transaksi sesuai dengan kondisi dan ketentuan yang berlaku.
