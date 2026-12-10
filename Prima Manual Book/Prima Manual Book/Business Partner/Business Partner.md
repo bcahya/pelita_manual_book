@@ -1,5 +1,8 @@
 # Business Partner
 
+.resetpagenumber start:{1}
+.formatpagenumber {1}
+
 Sebelum melakukan transaksi, user perlu memastikan data pendukung sudah tersedia, salah satunya **Business Partner**. Business Partner merupakan field mandatory pada transaksi seperti Purchase Order dan Sales Order, sehingga harus ditentukan terlebih dahulu.
 
 ## Langkah Membuat Business Partner
