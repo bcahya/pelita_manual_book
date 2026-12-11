@@ -1456,3 +1456,29 @@ Ikuti langkah berikut untuk mengakses Report Cross Check Selisih Rekening Koran:
 Berikut contoh Report Cross Check Selisih Rekening Koran:
 
 ![rek](../selisih_rek_koran.png "Report Cross Check Selisih Rekening Koran") {#Figure425}
+
+## Report Listing Return Toko
+
+Ikuti langkah berikut untuk mengakses Report Listing Return Toko:
+
+1. Buka menu **SIS Print Listing Retur Toko**.
+2. Tentukan **Movement Date**.
+3. Tentukan **Warehouse**.
+4. Klik **OK**.
+
+Berikut contoh Report Listing Return Toko:
+
+![listing](../listing_retur_toko.png "Report Listing Return Toko") {#Figure426}
+
+## Report Listing Penerimaan Toko Kecil
+
+Ikuti langkah berikut untuk mengakses Report Listing Penerimaan Toko Kecil:
+
+1. Buka menu **SIS Print Listing Penerimaan Toko Kecil**.
+2. Tentukan **Movement Date**.
+3. Tentukan **Warehouse**.
+4. Klik **OK**.
+
+Berikut contoh Report Listing Return Toko:
+
+![listing](../listing_terima_toko.png "Report Listing Penerimaan Toko Kecil") {#Figure427}

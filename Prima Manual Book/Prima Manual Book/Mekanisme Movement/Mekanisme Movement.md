@@ -294,9 +294,8 @@ User dapat membuat rute dengan langkah berikut:
 1. Buka menu **SIS Route**.
 2. Klik **New**.
 3. Isi **Search Key** dan **Name** untuk rute.
-4. Tentukan **Warehouse Asal**.
 
-![rute](../rute_head.png "Rute") {#Figure328}
+![rute](../header_rute.png "Rute") {#Figure328}
 
 5. Masuk ke tab **Route Line**.
 6. Tentukan **Warehouse Tujuan**.

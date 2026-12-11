@@ -377,9 +377,8 @@ Pada RDO Outlet, Warehouse From dapat multi, sedangkan Warehouse To hanya satu. 
 1. Buka menu **SIS Route**.
 2. Klik **New**.
 3. Isi **Search Key** dan **Name** untuk rute.
-4. Tentukan **Warehouse Asal**.
 
-![rute](../rute_head.png "Rute") {#Figure328}
+![rute](../header_rute.png "Rute") {#Figure328}
 
 5. Masuk ke tab **Route Line**.
 6. Tentukan **Warehouse Tujuan**.
@@ -394,8 +393,9 @@ Pada RDO Outlet, Warehouse From dapat multi, sedangkan Warehouse To hanya satu. 
 2. Tentukan **product** yang akan dikonfigurasi.
 3. Masuk ke tab **Product Route**.
 4. Tentukan **rute** untuk product tersebut.
+5. Tentukan **Warehouse Asal**.
 
-![rdo](../rute_product.png "Konfigurasi Rute di Product") {#Figure384}
+![rdo](../product_rute.png "Konfigurasi Rute di Product") {#Figure384}
 
 5. Klik **Save**.
 

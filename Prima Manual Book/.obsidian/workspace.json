@@ -13,12 +13,22 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Prima Manual Book/Mekanisme Pembayaran/Mekanisme Pembayaran.md",
+                "file": "Prima Manual Book/Request Distribution Order/RDO.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Mekanisme Pembayaran"
+              "title": "RDO"
+            }
+          },
+          {
+            "id": "1835be70efa74363",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ]
@@ -53,7 +63,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "payment allocation",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": true,
                 "collapseAll": false,
@@ -196,10 +206,19 @@
   },
   "active": "069fb2af657edcc7",
   "lastOpenFiles": [
+    "Prima Manual Book/product_rute.png",
+    "Prima Manual Book/Mekanisme Movement/Mekanisme Movement.md",
+    "Prima Manual Book/header_rute.png",
+    "Prima Manual Book/Material Receipt/Material Receipt.md",
+    "Prima Manual Book/approval_mr.png",
+    "Prima Manual Book/Report/Report.md",
+    "listing_terima_toko.png",
+    "Prima Manual Book/listing_terima_toko.png",
+    "Prima Manual Book/listing_retur_toko.png",
+    "Prima Manual Book/Mekanisme Pembayaran/Mekanisme Pembayaran.md",
     "Prima Manual Book/Kontra Bon/Kontra Bon.md",
     "Prima Manual Book/Konfigurasi Document Type/Konfigurasi Document Type.md",
     "Prima Manual Book/Konfigurasi di Server/Konfigurasi di Server.md",
-    "Prima Manual Book/Mekanisme Pembayaran/Mekanisme Pembayaran.md",
     "Prima Manual Book/Stock Opname Charging/Stock Opname Charging.md",
     "Prima Manual Book/Material Management/Material Management.md",
     "Prima Manual Book/POP BoM dan MO/Production Order Planning.md",
@@ -207,20 +226,13 @@
     "Prima Manual Book/block_move.png",
     "Prima Manual Book/allow_move.png",
     "Prima Manual Book/POP BoM dan MO/Manufacturing Order.md",
-    "Prima Manual Book/Report/Report.md",
     "Prima Manual Book/selisih_rek_koran.png",
     "selisih_rek_koran.png",
     "Prima Manual Book/Attribute Set Instance/Attribute Set Instance.md",
     "Prima Manual Book/Konfigurasi Charge/Konfigurasi Charge.md",
     "Prima Manual Book/success_charge.png",
-    "Prima Manual Book/charge_2.png",
-    "Prima Manual Book/filter_charge.png",
-    "error_so.png",
-    "Prima Manual Book/error_so.png",
     "Prima Manual Book/Manajemen Penyusutan dan Disposal Asset/Manajemen Asset.md",
     "Prima Manual Book/Asset Management/Asset Management.md",
-    "Prima Manual Book/export_print.png",
-    "Prima Manual Book/Mekanisme Movement/Mekanisme Movement.md",
     "Prima Manual Book/Purchase Order/Purchase Order.md",
     "Prima Manual Book/Security di iDempiere/Security di iDempiere.md",
     "Prima Manual Book/Mekanisme Posting Jurnal/Mekanisme Posting Jurnal.md",
@@ -231,8 +243,6 @@
     "Prima Manual Book/Cost Adjustment/Cost Adjustment.md",
     "Prima Manual Book/Cost of Production/Cost of Production.md",
     "Prima Manual Book/Document Sequence/Document Sequence.md",
-    "Prima Manual Book/Tools/Tools.md",
-    "Prima Manual Book/Sales Order/Sales Order.md",
     "Prima Manual Book/Register Saldo Bank",
     "Prima Manual Book/Business Partner",
     "Prima Manual Book/Payment Term",

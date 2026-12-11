@@ -46,7 +46,7 @@ Contoh:
 - Movement Date yang diperbolehkan: **17–20 Agustus**
 
 Jika tanggal yang diinput berada di luar rentang tersebut, sistem tidak mengizinkan MR/BPB untuk diproses.
-## Validasi Quantity MR/BPB terhadap PO dan ASI
+## Validasi Quantity MR/BPB terhadap PO dan ASI dengan Allowance
 
 Sistem melakukan validasi quantity pada **Material Receipt (MR)/BPB** untuk memastikan quantity barang yang diterima sesuai dengan quantity yang tercantum pada **Purchase Order (PO)**. Jika transaksi menggunakan **ASI**, sistem juga melakukan validasi terhadap quantity yang tercantum pada ASI.
 
@@ -58,6 +58,17 @@ Quantity yang diproses pada MR/BPB tidak boleh melebihi quantity pada PO. Sistem
 Jika product memiliki **allowance**, sistem memperbolehkan quantity MR/BPB melebihi quantity PO sesuai dengan batas allowance yang telah ditentukan.
 
 Allowance berfungsi sebagai batas toleransi penerimaan dan hanya dapat digunakan sampai dengan nilai yang telah ditentukan. Jika quantity MR/BPB melebihi quantity PO dan juga melewati batas allowance, sistem akan menolak proses MR/BPB. Sistem juga memperhitungkan quantity yang telah diterima sebelumnya sehingga user tidak dapat melakukan penerimaan melebihi total quantity yang masih diperbolehkan.
+
+### Konfigurasi Needs Approval within Allowance
+
+Saat Qty MR > Qty PO namun masih dalam batas Allowance, kebutuhan approval ditentukan melalui field **Needs Approval within Allowance** pada **Document Type Material Receipt**:
+
+- **Needs Approval within Allowance = Y** — Jika Qty MR > Qty PO, meskipun masih dalam batas Allowance, transaksi membutuhkan approval.
+- **Needs Approval within Allowance = N** — Transaksi tidak membutuhkan approval selama Qty MR masih dalam batas Allowance.
+
+![approve](../approval_mr.png "Konfigurasi Needs Approval within Allowance") {#Figure427}
+
+Pada kedua kondisi, approval tetap diperlukan jika Qty MR melebihi batas Allowance.
 ### Ketentuan Quantity dengan ASI
 
 Untuk transaksi yang menggunakan **ASI**, quantity yang tercantum pada ASI harus sesuai dengan quantity yang diproses pada MR.
