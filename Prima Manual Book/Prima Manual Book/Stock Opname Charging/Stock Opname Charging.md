@@ -39,7 +39,7 @@ Di SCI, terdapat 4 tipe charging untuk stock opname:
 ![doc type](../doc_type_so.png "Konfigurasi Document Type") {#Figure369}
 
 5. Klik **Save**.
-## Konfigurasi API
+## Konfigurasi API dan Charging
 
 ### Harga Netto Produk
 
@@ -70,6 +70,23 @@ Ikuti langkah berikut untuk melakukan konfigurasi API di System Configurator:
 6. Klik **save**
 
 Karena data quantity penjualan bersumber dari POS di luar sistem, konfigurasi ini diperlukan agar sistem dapat mengambil dan memperhitungkan data tersebut dalam kalkulasi toleransi charge stock opname.
+
+### Konfigurasi Perhitungan Charge Tipe 5
+
+Pada perhitungan ke-3 Charge Tipe 5, hasil perhitungan 2 dikalikan **50%** untuk menentukan varian selisih. Karena perhitungan charge dilakukan oleh sistem, faktor pengali 50% tersebut perlu dikonfigurasi terlebih dahulu di sistem. Ikuti langkah berikut untuk melakukan konfigurasi:
+
+1. Buka menu **System Configurator**.
+2. Klik **New**.
+3. Input nama configurator: **SIS_CHARGE_POLO_PERCENT**.
+4. Pada field **Configured Value**, input **50**.
+5. Pada field **Configuration Level**, pilih **Client**.
+6. Klik **Save**.
+
+
+![config](../config_tipe5.png "Konfigurasi Perhitungan Charge Tipe 5") {#Figure428}
+
+
+> **Catatan:** Nilai yang diinput adalah angka persen (**50**), bukan desimal (0,5). Jika kebijakan perusahaan berubah, ubah nilai pada configurator ini tanpa perlu mengubah perhitungan di sistem.
 ## Konfigurasi Product untuk Stock Opname
 
 Tidak semua product dilakukan stock opname — hanya product tertentu yang telah dipilah oleh perusahaan. Sebelum menjalankan stock opname, lakukan konfigurasi product beserta charge type-nya terlebih dahulu.
@@ -108,9 +125,9 @@ Setelah Charge Category dan Charge Sub Category selesai dikonfigurasi, lakukan k
 2. Isi field-field yang dibutuhkan
 3. Pada field **Charge Type** tentukan tipe sesuai kebijakan
 4. Pada field **SIS Charge Category** pilih kategory sesuai kebijakan
-5. Pada field **SIS Charge Sub Category** pilih sub kategori sesuai kebijakan
-6. Pada field **Charge Multiply Rate** tentukan nilai sesuai kebijakan
-7. Pada field **Charge Tolerance** tentukan nilai sesuai kebijakan
+5. Pada field **SIS Charge Sub Category** pilih sub kategori sesuai kebijakan. Field ini hanya berlaku untuk **Charge Type 1 sampai 4**.
+6. Pada field **Charge Multiply Rate** tentukan nilai sesuai kebijakan. Field ini hanya berlaku untuk **Charge Type 1 sampai 4**.
+7. Pada field **Charge Tolerance** tentukan nilai sesuai kebijakan. Field ini hanya berlaku untuk **Charge Type 1 sampai 4**.
 8. Tentukan periode stock opname sesuai kebutuhan, yaitu **PI Harian**, **PI Mingguan**, **PI Bulanan**, atau **PI Hot Item**
 9. Klik save
 

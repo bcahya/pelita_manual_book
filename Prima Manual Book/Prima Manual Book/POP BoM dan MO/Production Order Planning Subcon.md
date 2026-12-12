@@ -121,6 +121,54 @@ Selain itu, lakukan konfigurasi **Scheduler** sebelum memulai transaksi. Sistem 
 
 Setelah Scheduler berjalan dan Material Receipt/BPB di-complete, sistem otomatis membuat **Cost Adjustment** sesuai jadwal Scheduler. Nomor dokumen Cost Adjustment juga akan muncul di **Receipt Line** sebagai referensi.
 
+## Konfigurasi Auto Generate ke POP Child
+
+Pada Production Order Planning (POP) CMT, sistem hanya men-generate **MO** untuk produk WIP yang diproduksi oleh perusahaan sendiri. Untuk produk WIP yang diproduksi pihak ketiga (CMT), proses dipicu melalui **Purchase Order**.
+
+Untuk mengurangi langkah manual dari Requisition hingga Complete, sistem menyediakan otomatisasi berikut:
+
+- Saat **Generate MO** dijalankan pada POP Line, sistem otomatis meng-complete **Requisition** dan **Purchase Order**.
+- **POP Child** yang ter-create saat PO CMT di-complete otomatis menjalankan **Generate POP BoM** dan **Generate MO**.
+
+Dengan mekanisme ini, user tidak perlu memproses Requisition dan Purchase Order satu per satu untuk setiap CMT.
+
+### Konfigurasi Sistem
+
+Agar mekanisme ini berjalan, lakukan dua konfigurasi berikut di **System Configurator**.
+
+#### 1. Aktivasi Auto Generate POP BoM dan MO untuk CMT
+
+1. Buka menu **System Configurator**.
+2. Klik **New**.
+3. Input nama configurator: **SIS_AUTO_GENERATE_POP_BOM_MO_FOR_CMT**.
+4. Pada field **Configured Value**, input **Y**.
+5. Pada field **Configuration Level**, pilih **Client**.
+6. Klik **Save**.
+
+#### 2. Document Type Purchase Order CMT
+
+Karena PO di-complete otomatis oleh sistem, tentukan Document Type PO CMT yang digunakan:
+
+1. Buka menu **System Configurator**.
+2. Klik **New**.
+3. Input nama configurator: **SIS_DOCTYPE_PO_POP_ID**.
+4. Pada field **Configured Value**, input **C_DocType_ID** dari document type PO CMT.
+5. Pada field **Configuration Level**, pilih **Client**.
+6. Klik **Save**.
+
+### Konfigurasi Business Partner CMT
+
+Informasi pada PO CMT yang di-complete otomatis diambil dari master **Business Partner**. Oleh karena itu, lakukan konfigurasi berikut untuk masing-masing Business Partner CMT:
+
+1. Buka menu **Business Partner**.
+2. Tentukan **Business Partner** yang akan dikonfigurasi.
+3. Input **Payment Rule** sesuai kebutuhan.
+4. Input **Purchase Price List** sesuai ketentuan.
+5. Input **Purchase Tax** sesuai kebijakan.
+6. Tentukan **PO Payment Term** sesuai kebijakan.
+7. Klik **Save**.
+
+> **Catatan:** Konfigurasi Business Partner harus dilakukan sebelum membuat POP. Jika Payment Rule, Price List, Tax, dan Payment Term belum ditentukan, POP tidak dapat diproses.
 ## Keterkaitan dengan POP Induk
 
 Pada proses **Production Order Planning (POP)** yang melibatkan Subcon, sistem akan membuat POP turunan saat Purchase Order atas hasil Subcon diproses. POP turunan ini digunakan untuk memproduksi product _semi-finished goods_ secara internal tanpa melibatkan pihak ketiga.

@@ -828,12 +828,25 @@ Langkah Akses Laporan Export Purchase Order:
 
 1. Buka menu **SIS Export PO**.
 2. Tentukan **Date Ordered**.
-3. Field **Show Price**, bersifat opsional. Field ini bertujuan untuk menampilkan harga pada Purchase Order.
+3. Input **parameter** yang tersedia sesuai kebutuhan.
 4. Klik **OK**.
 
 Berikut contoh export purchase order:
 
-![export po](../export.png "Laporan Export PO") {#Figure290}
+![export po](../po_non_price.png "Laporan Export PO") {#Figure290}
+
+## Laporan Export Purchase Order Price
+
+Langkah Akses Laporan Export Purchase Order Price:
+
+1. Buka menu **SIS Export PO Price**.
+2. Tentukan **Date Ordered**.
+3. Input **parameter** yang tersedia sesuai kebutuhan.
+4. Klik **OK**.
+
+Berikut contoh export purchase order price:
+
+![export po](../po_price.png "Laporan Export PO Price") {#Figure427}
 
 ## Laporan Harga Jual Artikel Per ICPL
 
