@@ -123,9 +123,7 @@ Setelah Scheduler berjalan dan Material Receipt/BPB di-complete, sistem otomatis
 
 ## Konfigurasi Auto Generate ke POP Child
 
-Pada Production Order Planning (POP) CMT, sistem hanya men-generate **MO** untuk produk WIP yang diproduksi oleh perusahaan sendiri. Untuk produk WIP yang diproduksi pihak ketiga (CMT), proses dipicu melalui **Purchase Order**.
-
-Untuk mengurangi langkah manual dari Requisition hingga Complete, sistem menyediakan otomatisasi berikut:
+Pada Production Order Planning (POP) CMT, sistem hanya men-generate **MO** untuk produk WIP yang diproduksi oleh perusahaan sendiri. Untuk produk WIP yang diproduksi pihak ketiga (CMT), proses dipicu melalui **Purchase Order**. Untuk mengurangi langkah manual dari Requisition hingga Complete, sistem menyediakan otomatisasi berikut:
 
 - Saat **Generate MO** dijalankan pada POP Line, sistem otomatis meng-complete **Requisition** dan **Purchase Order**.
 - **POP Child** yang ter-create saat PO CMT di-complete otomatis menjalankan **Generate POP BoM** dan **Generate MO**.
