@@ -453,3 +453,53 @@ Setelah RDO di-Complete, sistem akan membuat dokumen **Inventory Move Delivery**
 Hal yang sama berlaku pada proses penerimaan. Ketika **Inventory Move Receipt** dibuat secara manual atau terbentuk secara otomatis sesuai konfigurasi Auto Receipt pada Document Type RDO, informasi POP, POP Line, dan MO akan tersalin secara otomatis ke header Inventory Move Receipt.
 
 Dengan demikian, Inventory Move Delivery dan Inventory Move Receipt yang terbentuk dari RDO memiliki relasi dengan POP dan MO terkait, sehingga transaksi perpindahan bahan baku untuk kebutuhan produksi dapat ditelusuri berdasarkan dokumen produksinya.
+
+## Auto Close RDO
+
+Dalam periode RDO mingguan atau bulanan, perusahaan dapat memiliki banyak dokumen RDO, terutama karena jumlah outlet cukup banyak. RDO terdiri dari dua tipe, yaitu **Outlet** dan **Pusat**. Untuk memudahkan pengelolaan dokumen, RDO yang memenuhi kondisi tertentu dapat ditutup secara otomatis oleh sistem.
+
+Proses auto close dapat dijalankan melalui **Scheduler** dan menu **SIS Close RDO**. Sebelum menjalankannya, tentukan konfigurasi **Closed In Days** pada Document Type SIS RDO.
+
+### Konfigurasi Closed In Days di Document Type SIS RDO
+
+1. Buka menu **Document Type**.
+2. Tentukan Document Type **SIS RDO** yang akan dikonfigurasi.
+3. Pada field **Closed In Days (Complete)**, tentukan jangka waktu RDO berstatus _Complete_ akan di-_close_.
+4. Pada field **Closed In Days (Draft)**, tentukan jangka waktu RDO berstatus _Draft_ akan di-_void_.
+5. Pada field **Closed In Days (Prepare)**, tentukan jangka waktu RDO berstatus _Prepare/In Progress/Invalid_ akan di-_close_.
+6. Klik **Save**.
+
+Nilai **Closed In Days** menentukan jumlah hari sejak **Document Date** sebelum RDO dapat ditutup otomatis. Setelah melewati periode tersebut, RDO yang memenuhi kondisi diproses menjadi _Closed_ oleh sistem.
+
+#### Syarat RDO yang Dapat Di-close
+
+- RDO berstatus **Draft**.
+- RDO berstatus **Complete** namun Movement Delivery masih berstatus **Draft/In Progress**.
+
+Selain kedua kondisi tersebut, sistem tidak melakukan close RDO.
+
+> **Catatan:** Jika **Closed In Days** diset **0**, RDO dengan document type tersebut tidak akan diproses (baik berstatus Draft, Prepare, maupun Complete).
+
+### Close RDO Manual
+
+Proses penutupan RDO juga dapat dilakukan secara manual. Ikuti langkah berikut:
+
+1. Buka menu **SIS Close Document RDO**.
+2. Tentukan **Document Date**. Sistem menghitung selisih antara Document Date RDO dengan batas waktu yang ditentukan di document type.
+3. Tentukan **Document Type** yang akan diproses.
+4. Klik **OK**.
+
+### Close RDO melalui Scheduler
+
+Jika menggunakan Scheduler, RDO otomatis berstatus _Closed_ sesuai konfigurasi **Closed In Days** pada Document Type SIS RDO. Ikuti langkah berikut untuk mengkonfigurasi Scheduler:
+
+1. Buka menu **Scheduler**.
+2. Input **Name** dengan **SIS Close RDO**.
+3. Pada field **Process**, input **SIS Close RDO**.
+4. Pada field **Schedule**, tentukan jadwal eksekusi (menit, jam, atau hari).
+5. Pada field **Days to Keep Log**, tentukan berapa lama log hasil eksekusi disimpan oleh sistem.
+6. Klik **Save**.
+7. Klik **Not Schedule**.
+8. Klik **OK**.
+
+Setelah berstatus _Closed_, dokumen tidak dapat digunakan untuk transaksi lanjutan dan dinyatakan selesai sesuai proses bisnis yang berlaku.

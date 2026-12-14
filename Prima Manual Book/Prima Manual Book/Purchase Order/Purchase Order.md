@@ -261,7 +261,7 @@ Proses **Close PO** juga dapat dijalankan melalui **Scheduler**. Jika menggunaka
 
 Setelah berstatus **Closed**, dokumen tidak dapat digunakan untuk transaksi lanjutan dan dinyatakan selesai sesuai proses bisnis yang berlaku.
 
-> **Catatan:** Proses **Close** hanya dapat dilakukan pada Purchase Order yang  berstatus **Complete**.
+> **Catatan:** Proses **Close** hanya dapat dilakukan pada Purchase Order yang berstatus **Complete**.
 ### Menghapus Purchase Order
 
 Purchase Order dapat dihapus jika dokumen tidak lagi diperlukan, misalnya karena:

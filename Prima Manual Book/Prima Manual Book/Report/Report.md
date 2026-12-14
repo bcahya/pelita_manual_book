@@ -793,7 +793,7 @@ Langkah Akses Export Outstanding Movement:
 
 Berikut contoh report export outstanding movement:
 
-![move window](../ots_movement.png "Export Outstanding Movement") {#Figure274}
+![move window](../ots_move.png "Export Outstanding Movement") {#Figure274}
 
 ## Export Summary Movement
 
@@ -1010,7 +1010,10 @@ Ikuti langkah berikut untuk mengakses Report Kapasitas per Locator:
 
 1. Buka menu **SIS Report Capacity Locator**.
 2. Tentukan **Locator**.
-3. Klik **OK**.
+3. Tentukan **Sales Region** — Opsional.
+4. Tentukan **SIS Subbrand** — Opsional.
+5. Tentukan **Warehouse Type** — Bazar, Konter atau Showroom.
+6. Klik **OK**.
 
 Berikut contoh Laporan Kapasitas per Locator:
 
