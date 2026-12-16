@@ -1498,3 +1498,15 @@ Ikuti langkah berikut untuk mengakses Report Listing Penerimaan Toko Kecil:
 Berikut contoh Report Listing Return Toko:
 
 ![listing](../listing_terima_toko.png "Report Listing Penerimaan Toko Kecil") {#Figure427}
+
+## Laporan Export Summary RDO
+
+Ikuti langkah berikut untuk mengakses Export Summary RDO:
+
+1. Buka menu **SIS Export Summary RDO**.
+2. Tentukan  field-field filter yang dibutuhkan. Seluruh field bersifat opsional — gunakan filter sesuai kebutuhan
+3. Klik **OK**.
+
+Berikut contoh Export Summary RDO:
+
+![sum](../sum_rdo.png "Export Summary RDO") {#Figure428}

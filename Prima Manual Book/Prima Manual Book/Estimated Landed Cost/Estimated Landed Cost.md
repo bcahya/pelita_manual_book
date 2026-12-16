@@ -72,7 +72,9 @@ Karena Landed Cost bersifat estimasi, invoice yang terbentuk atas PO tersebut se
 
 ![landed](../real_land_cost.png "Landed Cost di Invoice Line") {#Figure195}
 
-9. Klik **Complete** pada dokumen Invoice.
+9. Pada field **Receipt Line**, pilih receipt line yang akan diproses.
+10. Klik **Save**.
+11. Klik **Complete** pada dokumen Invoice.
 
 Setelah Invoice di-complete, **Landed Cost Allocation** pada masing-masing cost element terisi otomatis sesuai perhitungan sistem.
 
@@ -84,12 +86,8 @@ Jika terdapat selisih antara Estimated Landed Cost dan realisasi biaya di produk
 
 ## Currency Type Pada Purchase Order dan Landed Cost
 
-Apabila Purchase Order (PO) menggunakan valuta asing, sedangkan realisasi Landed Cost menggunakan mata uang Rupiah, user perlu menentukan Currency Type pada Purchase Order. Currency Type menentukan jenis currency rate yang digunakan sistem untuk mengonversi nilai transaksi valuta asing ke Rupiah.
+Jika Purchase Order (PO) menggunakan valuta asing sedangkan realisasi **Landed Cost** menggunakan mata uang Rupiah, **Currency Type** pada PO menentukan jenis currency rate yang digunakan sistem untuk mengonversi nilai transaksi valuta asing ke Rupiah.
 
-Saat user menentukan Currency Type pada PO, sistem akan menggunakan currency rate berdasarkan type tersebut ketika user merealisasikan Landed Cost melalui AP Invoice. Apabila user tidak menentukan Currency Type pada PO, sistem akan menggunakan Currency Type Default yang telah dikonfigurasi sebagai dasar currency rate.
-### Ketentuan Currency Type
+Pada PO Valas, sistem otomatis menggunakan **Currency Type default**, sehingga currency rate yang digunakan adalah rate atas Currency Type default tersebut. Field Currency Type bersifat _read-only_, sehingga user tidak dapat mengubahnya.
 
-- **Currency Type ditentukan pada PO** → Sistem menggunakan currency rate berdasarkan Currency Type yang dipilih pada PO.
-- **Currency Type tidak ditentukan pada PO** → Sistem menggunakan Currency Type Default yang telah dikonfigurasi.
-
-Dengan konfigurasi tersebut, sistem dapat menentukan nilai Rupiah pada AP Invoice Landed Cost berdasarkan currency rate yang sesuai dengan transaksi Purchase Order.
+Dengan mekanisme ini, sistem dapat menentukan nilai Rupiah pada **AP Invoice Landed Cost** berdasarkan currency rate yang sesuai dengan transaksi Purchase Order.

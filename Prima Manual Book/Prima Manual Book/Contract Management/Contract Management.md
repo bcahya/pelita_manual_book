@@ -75,7 +75,6 @@ Ikuti langkah berikut untuk mengakses Contract Management di iDempiere:
   - Update Amount Schedule Invoice — Memperbarui nominal jika terdapat perubahan.
   - Update Date Schedule Invoice — Memperbarui tanggal; jika ada kompensasi, tanggal dapat dimajukan atau dimundurkan
   - Decrease Period CM Invoice — Mengurangi periode; nominal akan ter-kalkulasi otomatis sesuai periode baru.
-  - Update Amount Schedule Amortisasi — Memperbarui nominal amortisasi jika terdapat perubahan.
   - Update Date Schedule Amortisasi — Memperbarui tanggal amortisasi
   - SIS Update Total Amount Schedule CM — Memperbarui total amount schedule jika terdapat perubahan nominal di pertengahan periode; jika amount di AP Schedule Invoice diperbarui, amount di GL Amortisasi akan ikut disesuaikan secara otomatis.
 
@@ -83,7 +82,35 @@ Ikuti langkah berikut untuk mengakses Contract Management di iDempiere:
 
 9. Setelah schedule AP Invoice dan GL Amortization sudah sesuai, klik **Complete** pada dokumen Contract Management.
 10. Sistem otomatis men-generate AP Invoice dan GL Amortization sesuai date schedule yang telah dikonfigurasi.
+## Langkah Update Amount Contract
 
+Dalam proses Contract Management, nilai kontrak dapat mengalami perubahan selama periode kontrak berlangsung. Salah satu penyebabnya adalah perubahan harga sewa di tengah masa kontrak.
+
+Apabila terjadi perubahan nilai kontrak, user dapat melakukan **Update Amount** pada Contract Management sesuai dengan nilai kontrak terbaru. Proses update ini hanya berlaku untuk periode kontrak yang belum diproses atau belum digenerate menjadi transaksi.
+
+Sebagai contoh, nilai kontrak awal sebesar Rp10.000.000 untuk periode 12 bulan. Setelah kontrak berjalan selama satu bulan, invoice telah diproses dan amortisasi juga sudah berjalan. Kemudian, pada bulan kedua terdapat perubahan nilai kontrak menjadi Rp9.000.000.
+
+Perubahan nilai kontrak tersebut akan memengaruhi nilai invoice dan amortisasi untuk periode berikutnya. Namun, transaksi invoice dan amortisasi yang telah diproses sebelumnya tidak akan berubah karena transaksi tersebut sudah dilakukan.
+
+Untuk melakukan update nilai kontrak, ikuti langkah berikut:
+
+1. Buka menu **Contract Management**.
+2. Pilih contract yang akan diproses.
+3. Klik tombol **Update Amount Schedule Invoice**.
+4. Pada field **Line No**, biarkan kosong.
+5. Pada field **Amount**, masukkan nilai kontrak terbaru.
+
+![update](../update_amt.png "Update Amount") {#Figure429}
+
+6. Klik **OK**.
+
+Setelah proses berhasil, sistem akan memperbarui **AP Schedule Invoice** dan **GL Amortization Schedule** yang belum digenerate berdasarkan nilai kontrak terbaru. Sistem juga akan menyesuaikan **Total Invoice Amount** dan **Total GL Amount**.
+
+![update](../update_inv.png "AP Invoice Schedule Ter-Update") {#Figure430}
+
+![update](../update_amor.png "GL Amortization Schedule Ter-Update") {#Figure431}
+
+Dengan demikian, satu kali proses **Update Amount** akan memperbarui jadwal invoice dan amortisasi sekaligus. Transaksi yang telah digenerate sebelumnya tetap menggunakan nilai kontrak yang lama.
 ## Langkah Proses Kompensasi
 
 Jika terdapat kompensasi, proses kompensasi dapat dilakukan atas kontrak lain melalui field **Add Compensation**. Ikuti langkah berikut:

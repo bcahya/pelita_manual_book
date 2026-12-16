@@ -503,3 +503,50 @@ Jika menggunakan Scheduler, RDO otomatis berstatus _Closed_ sesuai konfigurasi *
 8. Klik **OK**.
 
 Setelah berstatus _Closed_, dokumen tidak dapat digunakan untuk transaksi lanjutan dan dinyatakan selesai sesuai proses bisnis yang berlaku.
+
+## RDO System 01
+
+Fitur RDO System 01 digunakan untuk mengakomodasi proses RDO yang melibatkan dua sistem, yaitu **System 01** dan **General**. Distribusi quantity antara kedua sistem ditentukan melalui konfigurasi sistem.
+
+Ketika dokumen RDO berhasil dicomplete, sistem akan otomatis membuat Inventory Move dengan dua Document Type, yaitu Movement Delivery (General) dan Movement Delivery 01 (System 01). Quantity pada masing-masing Inventory Move akan dibagi sesuai dengan proporsi distribusi yang telah dikonfigurasi sebelumnya.
+
+### Konfigurasi Proporsi Distribusi
+
+Sebelum melakukan transaksi RDO, user perlu mengatur proporsi distribusi antara System 01 dan General melalui menu **System Configurator** dengan langkah berikut:
+
+1. Buka menu **System Configurator**.
+2. Klik **New**.
+3. Isi field **Name** dengan **SIS_DEFAULT_DISTRIBUTION**.
+4. Isi field **Configured Value** dengan nilai angka distribusi sesuai kebijakan perusahaan.
+5. Klik **Save**.
+
+### Konfigurasi Document Type
+
+Setelah mengatur proporsi distribusi, tentukan Document Type yang akan digunakan untuk membuat Inventory Move General dan System 01.
+
+1. Buka menu **Document Type**.
+2. Pilih Document Type RDO yang akan dikonfigurasi.
+3. Pada field **RDO. Document Type Delivery**, tentukan Document Type untuk Movement Delivery General.
+4. Pada field **Document Type Movement Deliver 01**, tentukan Document Type untuk Movement Delivery System 01.
+5. Klik **Save**.
+
+### Transaksi RDO dengan Multi Warehouse Tujuan
+
+Setelah konfigurasi selesai, user dapat melakukan transaksi RDO dengan beberapa warehouse tujuan melalui langkah berikut:
+
+1. Buka menu **SIS RDO**.
+2. Klik **New**.
+3. Pilih Document Type yang telah dikonfigurasi sebelumnya.
+4. Tentukan **Warehouse** dan **Locator From**.
+5. Klik **Generate RDO Line**.
+6. Pilih product yang akan diproses.
+7. Tentukan quantity yang akan diproses.
+8. Klik **SIS Generate RDO Line**.
+9. Buka tab **RDO Line**.
+10. Tentukan **Warehouse** dan **Locator Tujuan** untuk masing-masing line.
+11. Klik **Save**.
+12. Klik **Complete**.
+
+Setelah RDO berhasil dicomplete, sistem akan otomatis membuat dua Inventory Move berdasarkan Document Type yang telah dikonfigurasi, yaitu Movement Delivery (General) dan Movement Delivery 01 (System 01).
+
+Quantity pada kedua Inventory Move tersebut akan didistribusikan sesuai dengan proporsi yang telah ditentukan pada konfigurasi SIS_DEFAULT_DISTRIBUTION. Dengan demikian, satu dokumen RDO dapat menghasilkan Inventory Move untuk General dan System 01 sesuai pembagian quantity yang berlaku.
