@@ -186,3 +186,11 @@ Sistem juga menampilkan harga netto untuk produk yang dilakukan stock opname. Ha
 4. Sistem akan menampilkan harga netto untuk artikel yang dipilih
 
 Jika produk tidak memiliki harga netto, sistem otomatis menggunakan harga default sebesar **75% dari ICPL**.
+
+## ICPL Stock Opname
+
+Sebelum melakukan stock opname di setiap warehouse, tentukan terlebih dahulu **ICPL Stock Opname** pada warehouse tersebut. Di PT Primajaya Pantes Garments, ICPL Stock Opname sama dengan ICPL Offline. Oleh karena itu, saat ICPL Offline ditentukan pada warehouse, sistem otomatis mengisi ICPL Stock Opname sesuai ICPL Offline tersebut, sehingga user tidak perlu menginputnya kembali.
+
+Jika ICPL Stock Opname berbeda dengan ICPL Offline, user tetap dapat mengubahnya karena field ICPL Stock Opname bersifat _editable_.
+
+![icpl](../icpl_stock.png "ICPL Stock Opname di Warehouse") {#Figure430}

@@ -82,7 +82,13 @@ Jika perlu meng-complete dokumen Physical Inventory dalam jumlah banyak gunakan 
 
 ![Complete](../Complete_Phys_Inven.png "Berhasil Complete") {#Figure108}
 
-Sistem otomatis meng-complete seluruh dokumen dalam rentang waktu yang dikonfigurasi.
+Sistem akan otomatis melakukan **Complete** pada seluruh dokumen Physical Inventory sesuai rentang waktu yang telah dikonfigurasi.
+
+Apabila terdapat product yang menggunakan ASI, tetapi ASI belum ditentukan pada saat transaksi, sistem akan otomatis melakukan **Auto Insert ASI** menggunakan ASI yang sudah tersedia (_existing ASI_) ketika dokumen diproses.
+
+Mekanisme ini berlaku untuk Document Type **Physical Inventory** dengan kondisi field **Manual ASI Selection** tidak dicentang. Jika field **Manual ASI Selection** dicentang, user harus menentukan ASI secara manual.
+
+![asi](../asi_so.png "Konfigurasi ASI di Document Type Physical Inventory") {#Figure431}
 ### Delete
 
 Jika perlu menghapus dokumen Physical Inventory yang tidak diperlukan atau merupakan duplikat, gunakan tools **SIS Delete Physical Inventory**. Ikuti langkah berikut:
