@@ -88,7 +88,14 @@ Pembelian bahan baku atau material untuk kebutuhan proses woven.
 
 ### PO Kecil
 
-Printout PO Kecil dirancang untuk kebutuhan operasional yang memerlukan dokumen PO dengan tampilan ringkas, sehingga informasi penting tetap tersedia tanpa menggunakan format PO yang kompleks.
+Printout PO Kecil dirancang untuk kebutuhan operasional yang memerlukan dokumen PO dengan tampilan ringkas, sehingga informasi penting tetap tersedia tanpa menggunakan format PO yang kompleks. Langkah Akses Printout PO Kecil
+
+1. Buka menu **Print Rekap PO Budget**.
+2. Tentukan **periode PO**.
+3. Tentukan **filter** yang dibutuhkan. Seluruh field bersifat opsional, sehingga filter dapat digunakan sesuai kebutuhan.
+4. Klik **OK**.
+
+Berikut contoh printout PO Kecil:
 
 ![po kecil](../po_kecill.png "Printout PO Kecil") {#Figure229}
 
@@ -111,7 +118,8 @@ Ikuti langkah berikut untuk mengakses rekapitulasi PO kecil:
 
 1. Buka menu **Print Report PO Kecil **.
 2. Tentukan **Periode Date**
-3. Klik **OK**.
+3. Tentukan **filter** yang dibutuhkan. Seluruh field bersifat opsional, sehingga filter dapat digunakan sesuai kebutuhan.
+4. Klik **OK**.
 
 Berikut contoh report rekapitulasi PO kecil:
 
@@ -1510,3 +1518,30 @@ Ikuti langkah berikut untuk mengakses Export Summary RDO:
 Berikut contoh Export Summary RDO:
 
 ![sum](../sum_rdo.png "Export Summary RDO") {#Figure428}
+
+## Export Harga Jual Artikel Per ICPL
+
+Langkah Akses Export Harga Jual Artikel Per ICPL:
+
+1. Buka menu **SIS Export Harga Jual Artikel Per ICPL**.
+2. Tentukan **ICPL** yang akan diproses.
+3. Tentukan  field-field filter yang dibutuhkan. Seluruh field bersifat opsional — gunakan filter sesuai kebutuhan
+4. Klik **OK**.
+
+Berikut contoh Export Harga Jual Artikel Per ICPL:
+
+![report](../export_hrg_artikel.png "Export Harga Jual Artikel per ICPL") {#Figure429}
+
+## Export Product
+
+Tools **Export Product** digunakan untuk mengunduh data **header product** dan **account** berdasarkan **Product Category**, **Sub Brand**, atau **MClass**. Dengan tools ini, user tidak perlu mengunduh product satu per satu karena seluruh data dapat diunduh sekaligus. Langkah Akses Export Product
+
+1. Buka menu **SIS Export Product**.
+2. Tentukan **Product Category** yang akan diproses.
+3. Tentukan **Sub Brand** yang akan diproses _(opsional)_.
+4. Tentukan **MClass** yang akan diproses _(opsional)_.
+5. Klik **OK**.
+
+Berikut contoh hasil Export Product:
+
+![report](../export_product.png "Export Product") {#Figure430}

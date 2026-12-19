@@ -1,9 +1,28 @@
 # Allowance Penerimaan (Material Receipt)
 
 Allowance adalah batas toleransi maksimum penerimaan barang (dalam persentase) yang diizinkan melebihi quantity Purchase Order tanpa memerlukan justifikasi tambahan. Jika quantity yang diterima melampaui batas ini, sistem otomatis menandai transaksi untuk memerlukan persetujuan dari PIC yang berwenang sebelum dokumen dapat di-finalisasi.
-## Konfigurasi Allowance di Product
+## Konfigurasi Allowance
 
-Allowance dikonfigurasi di level master produk. Saat produk tersebut dibeli melalui Purchase Order, allowance akan berlaku otomatis saat penerimaan barang (Material Receipt). Ikuti langkah berikut untuk mengkonfigurasi allowance di product:
+**Allowance** dapat dikonfigurasi di level **Product Category** maupun **master Product**. Jika Allowance sudah dikonfigurasi di Product Category, informasi Allowance otomatis tersalin ke product baru yang dibuat dengan Product Category tersebut. Untuk product _existing_ yang menggunakan Product Category yang sama, informasi Allowance juga dapat diperbarui melalui proses update.
+
+### Konfigurasi Allowance di Product Category
+
+Ikuti langkah berikut untuk memperbarui Allowance pada product existing di Product Category tertentu:
+
+1. Buka menu **Product Category**.
+2. Tentukan **Product Category** yang akan dikonfigurasi.
+3. Pada field **Allowance**, tentukan nilai Allowance (dalam persen).
+4. Klik tombol **Update Allowance**.
+
+![pc](../allowance_pc.png "Konfigurasi Allowance di Product Category") {#Figure431}
+
+5. Klik **OK**.
+
+Sistem otomatis memperbarui informasi Allowance pada seluruh product existing yang menggunakan Product Category tersebut.
+
+### Konfigurasi Allowance di Master Product
+
+Selain di Product Category, Allowance juga dapat dikonfigurasi langsung di master Product. Ikuti langkah berikut:
 
 1. Buka menu **Product**.
 2. Buat produk baru.
@@ -13,6 +32,8 @@ Allowance dikonfigurasi di level master produk. Saat produk tersebut dibeli mela
 ![allowance](../Allowance_Product.png "Allowance di Produk") {#Figure131}
 
 5. Klik **Save**.
+
+Saat produk tersebut dibeli melalui Purchase Order, allowance akan berlaku otomatis saat penerimaan barang (Material Receipt).
 ## Implementasi Allowance
 ### Skenario Qty dalam batas Allowance
 

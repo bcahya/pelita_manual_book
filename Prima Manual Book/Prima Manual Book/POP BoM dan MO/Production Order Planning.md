@@ -314,7 +314,7 @@ Sesuaikan konfigurasi ini dengan kebutuhan operasional perusahaan sebelum mempro
 
 Dokumen Production akan terbentuk secara otomatis ketika Manufacturing Order (MO) diproses hingga Complete. Pembuatan Production dapat dilakukan melalui dua mekanisme, yaitu dengan mengisi Qty pada tab **Production Report Quantity** atau melalui button **SIS Generate Production From MO**.
 
-Jika Production dibuat melalui tab Production Report Quantity, tanggal produksi akan mengikuti tanggal ketika Manufacturing Order di-Complete. Sementara itu, jika Production dibuat melalui button SIS Generate Production From MO, user dapat menentukan tanggal produksi secara manual sehingga tanggal Production dapat berbeda dengan tanggal Manufacturing Order.
+Jika Production dibuat melalui button SIS Generate Production From MO, user dapat menentukan tanggal produksi secara manual sehingga tanggal Production dapat berbeda dengan tanggal Manufacturing Order.
 
 Berikut langkah-langkah untuk menentukan tanggal produksi melalui button SIS Generate Production From MO:
 
@@ -333,6 +333,20 @@ Sistem akan membuat dokumen Production secara otomatis berdasarkan Qty Produce d
 
 ![prod](../production.png "Production") {#Figure372}
 
+Jika produksi dilakukan dengan mengisi **Qty** pada tab **Production Report Quantity**, user dapat menentukan **tanggal produksi** secara manual. Dengan demikian, tanggal **Production** dapat berbeda dengan tanggal **Manufacturing Order**. Langkah menentukan tanggal produksi:
+
+1. Buka menu **SIS Manufacturing Order**.
+2. Tentukan **Manufacturing Order** yang akan diproses. Pastikan seluruh transaksi pendukung, mulai dari Requisition hingga Inventory Move, telah selesai diproses.
+3. Masuk ke tab **Production Report Quantity**.
+4. Tentukan **Qty** yang akan diproduksi.
+5. Tentukan **Production Date**. Nilai default adalah tanggal saat ini (_current date_).
+
+![pr](../pr_date_report.png "Production Date") {#Figure432}
+
+6. Kembali ke header **Manufacturing Order**.
+7. Klik **Complete** pada Manufacturing Order.
+
+Sistem otomatis membuat dokumen **Production** berdasarkan Qty yang telah ditentukan. Tanggal Production mengikuti tanggal yang diinput pada field **Production Date**.
 ## Nilai Hasil Produksi
 
 Dalam proses produksi, Qty hasil produksi dapat berupa bilangan bulat atau desimal. Nilai tersebut dipengaruhi oleh kebutuhan Qty komponen yang ditentukan pada Bill of Material (BoM) masing-masing produk WIP.
