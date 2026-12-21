@@ -34,20 +34,14 @@ Sebelum menjalankan proses Generate MPS, lakukan konfigurasi Document Type MPS t
 1. Buka menu **Generate MPS**
 2. Pilih organisasi yang akan digunakan
 3. Pilih file **CSV** sebagai sumber data produksi
-4. Tentukan nilai Distribute (%) untuk mengatur distribusi produksi antara:
-  - Non System 01
-  - System 01
-
-	Sisa persentase dari distribusi Non System 01 akan otomatis dialokasikan ke System 01.
 
 
 	![Generate MPS](../SIS_MPS.png "SIS Generate MPS") {#Figure27}
 
 
 	
-5. Jalankan proses **Generate MPS**.
-
-6. Setelah proses berhasil, sistem akan membentuk dokumen MPS berdasarkan:
+4. Jalankan proses **Generate MPS**.
+5. Setelah proses berhasil, sistem akan membentuk dokumen MPS berdasarkan:
   - Tanggal produksi
   - Quantity produk
   - Mapping data pada file CSV
@@ -56,10 +50,14 @@ Sebelum menjalankan proses Generate MPS, lakukan konfigurasi Document Type MPS t
 
 
 	
+6. Tentukan **Warehouse 1** dan **Warehouse 2**. Kedua warehouse ini menentukan **BoM** yang digunakan pada POP berdasarkan **Production Warehouse**.
+
+![mps](../wh_mps.png "Warehouse MPS") {#Figure430}
+
 7. Setelah dokumen MPS di-Complete, sistem otomatis membentuk: POP 1 dan POP 2
 
 
-	![MPS](../MPS_3.png "Hasil Generate MPS untuk Masing-Masing POP") {#Figure29}
+	![MPS](../pop_mps.png "Hasil Generate MPS untuk Masing-Masing POP") {#Figure29}
 
 8. Document Date pada POP yang terbentuk akan mengikuti Date Schedule yang telah ditentukan sebelumnya.
 9. Dokumen POP yang terbentuk memiliki status **Draft** dan dapat di-Complete secara manual sesuai kebutuhan

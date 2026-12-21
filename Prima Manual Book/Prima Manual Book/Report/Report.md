@@ -133,7 +133,7 @@ Ikuti langkah berikut untuk mengakses report requisition:
 3. Klik **SIS Print Document Requisition**.
 4. Klik **OK**.
 
-![pr](../print_pr.png "Requisition") {#Figure242}
+![pr](../print_requisition.png "Requisition") {#Figure242}
 ## Report Material Receipt (MR/BPB)
 
 Report MR digunakan untuk mencetak dokumen permintaan material yang diajukan secara internal oleh divisi produksi ke bagian gudang/persediaan. Permintaan ini diproses lebih lanjut menjadi Purchase Order jika stok tidak mencukupi, atau dipenuhi langsung dari stok gudang. Klasifikasi report MR adalah sebagai berikut:

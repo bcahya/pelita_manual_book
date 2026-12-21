@@ -2,19 +2,9 @@
 
 ## Document Type Movement POP
 
-Saat Production Order Planning (POP) melibatkan banyak warehouse, tidak semua user memiliki hak akses ke seluruh warehouse. Umumnya, satu user hanya memiliki akses ke satu warehouse saat produk akan dipindahkan (_movement_). Untuk mengatasi hal ini, sistem menyediakan konfigurasi **Document Type Movement** per warehouse, sehingga setiap user tetap dapat mengakses dokumen movement sesuai aksesnya.
+Saat Production Order Planning (POP) melibatkan banyak warehouse, tidak semua user memiliki hak akses ke seluruh warehouse. Umumnya, satu user hanya memiliki akses ke satu warehouse saat produk akan dipindahkan (_movement_). Untuk mengatasi hal ini, sistem menyediakan konfigurasi **Document Type Movement** per warehouse and locator, sehingga setiap user tetap dapat mengakses dokumen movement sesuai aksesnya.
 
-Ikuti langkah berikut untuk mengkonfigurasi Document Type Movement di warehouse:
-
-1. Buka menu **Warehouse and Locator**.
-2. Tentukan **Search Key** dan **Name** warehouse tersebut.
-3. Pada field **Document Type Movement**, pilih document type sesuai konfigurasi.
-
-![wh](../movement_wh.png "Konfigurasi Document Type Movement di Warehouse") {#Figure207}
-
-4. Klik **Save**.
-
-Document Type yang dikonfigurasi di Document Type POP dapat menggunakan **Document Type Movement General** yang khusus diperuntukkan untuk POP. Jika konfigurasi Document Type Movement tidak dilakukan di warehouse, sistem otomatis menggunakan Document Type Movement yang dikonfigurasi di Document Type POP.
+Document Type yang dikonfigurasi di Document Type POP dapat menggunakan **Document Type Movement General** yang khusus diperuntukkan untuk POP. Jika konfigurasi Document Type Movement tidak dilakukan di locator, sistem otomatis menggunakan Document Type Movement yang dikonfigurasi di Document Type POP.
 
 Berikut contoh implementasinya di Production Order Planning (POP):
 
@@ -40,17 +30,31 @@ Konfigurasi dilakukan melalui menu **Warehouse and Locator** untuk masing-masing
 7. Pada field **DocType Movement Out**, pilih Document Type sesuai konfigurasi.
 8. Pada field **DocType Movement In**, pilih Document Type sesuai konfigurasi.
 
-![wh](../doc_locator.png "Konfigurasi DocType Movement di Locator") {#Figure391}
+![wh](../wh_locator.png "Konfigurasi DocType Movement di Locator") {#Figure391}
 
-9. Klik **Save**.
-10. Ulangi langkah 2–5 untuk locator lainnya yang perlu dikonfigurasi.
+9. Tentukan Document Type pada field **DocType Movement Out 01** untuk pergerakan POP System 01.
+10. Tentukan Document Type pada field **DocType Movement In 01** untuk pergerakan POP System 01.
+11. Klik **Save**.
+12. Ulangi langkah 2–5 untuk locator lainnya yang perlu dikonfigurasi.
 
-Berikut contoh implementasi konfigurasi ini di Production Order Planning (POP):
+Berikut contoh penerapan konfigurasi Document Type **Movement Out** dan **Movement In** pada transaksi **Production Order Planning (POP)**:
 
 ![wh](../mov_out.png "Movement Dari Gudang Bahan Baku") {#Figure315}
 
 ![wh](../mov_in.png "Movement Dari Intransit ke Warehouse Tujuan") {#Figure316}
 
+### Penerapan Konfigurasi pada POP dari MPS
+
+Ketika POP dibuat dari MPS, sistem akan membagi POP berdasarkan persentase distribusi yang telah dikonfigurasi sebelumnya, yaitu menjadi **POP 01 (System 01)** dan **POP 02 (General)**.
+
+Masing-masing POP akan menggunakan konfigurasi Document Type Inventory Move yang berbeda sesuai pengaturan pada Locator, dengan ketentuan sebagai berikut:
+
+- **POP 01 (System 01):** Inventory Move menggunakan konfigurasi **DocType Movement Out 01** dan **DocType Movement In 01** pada Locator.
+- **POP 02 (General):** Inventory Move menggunakan konfigurasi **DocType Movement Out 02** dan **DocType Movement In 02** pada Locator.
+
+Dengan konfigurasi tersebut, sistem dapat membedakan Document Type Inventory Move yang digunakan untuk POP System 01 dan POP General secara otomatis sesuai jenis POP yang dihasilkan dari MPS. Berikut contoh Inventory Move yang dihasilkan dari POP **System 01**:
+
+![move](../move_01.png "Inventory Move dengan Doc Type 01") {#Figure432}
 ## Implementasi Inventory Move POP
 
 Sistem membuat **Inventory Move** secara otomatis saat user menjalankan **Generate MO**. Pada proses tersebut, sistem akan membuat **Manufacturing Order (MO)**, **Requisition** apabila stok tidak mencukupi, dan Inventory Move.
