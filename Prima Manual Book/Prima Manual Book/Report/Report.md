@@ -1545,3 +1545,43 @@ Tools **Export Product** digunakan untuk mengunduh data **header product** dan *
 Berikut contoh hasil Export Product:
 
 ![report](../export_product.png "Export Product") {#Figure430}
+
+## Report Manufacturing Order
+
+Langkah Akses Report Manufacturing Order:
+
+1. Buka menu **SIS Manufacturing Order**.
+2. Klik tombol **Setting (⚙)**.
+3. Klik **SIS Print Document MO**.
+4. Klik **OK**.
+
+Berikut contoh Report Manufacturing Order:
+
+![report](../print_mo.png "Report Manufacturing Order") {#Figure431}
+
+## Report Production
+
+Langkah Akses Report Production:
+
+1. Buka menu **Production (Single Product)**.
+2. Klik tombol **Setting (⚙)**.
+3. Klik **SIS Print Document Production**.
+4. Klik **OK**.
+
+Berikut contoh Report Production:
+
+![report](../print_prod.png "Report Production") {#Figure432}
+## Report Listing Production Outlet
+
+Langkah Akses Report Listing Production Outlet:
+
+1. Buka menu **SIS Report Listing Production Outlet**.
+2. Tentukan **Movement Date**.
+3. Tentukan **Warehouse**.
+4. Tentukan **Locator**.
+5. Tentukan **Document Type** yang akan diproses _(opsional)_.
+6. Klik **OK**.
+
+Berikut contoh Report Listing Production Outlet:
+
+![report](../print_list_prod.png "Report Listing Production Outlet") {#Figure433}

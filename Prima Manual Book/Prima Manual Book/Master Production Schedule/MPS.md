@@ -18,6 +18,7 @@ Sebelum menjalankan proses Master Production Schedule, pastikan beberapa hal ber
 3. Date schedule sebagai acuan tanggal rencana produksi
 
 	![Konfigurasi MP](../MPS_1.png "Template csv Production Schedule") {#Figure25}
+
 ## Konfigurasi Document MPS
 
 Sebelum menjalankan proses Generate MPS, lakukan konfigurasi Document Type MPS terlebih dahulu.
@@ -29,6 +30,26 @@ Sebelum menjalankan proses Generate MPS, lakukan konfigurasi Document Type MPS t
 
 	![Document MPS](../Doc_MPS.png "Konfigurasi Document MPS") {#Figure26}
 
+
+## Konfigurasi Distribusi
+
+Pada proses Generate MPS, sebelumnya user harus menentukan nilai **Distribution** melalui menu **SIS Generate MPS** untuk mengatur proporsi pembagian antara System 01 dan General.
+
+Saat ini, konfigurasi Distribution dilakukan melalui master data karena setiap artikel dapat memiliki persentase distribusi yang berbeda. Dengan demikian, user tidak perlu lagi menentukan distribusi secara manual saat Generate MPS.
+
+### Langkah Membuat Master Distribution
+
+1. Buka menu **SIS Distribution Percent**.
+2. Tentukan nilai **Distribution** dalam satuan persen.
+3. Pilih **Product** yang akan menggunakan konfigurasi distribusi tersebut.
+4. Tentukan periode berlaku melalui field **Valid From** dan **Valid To**.
+5. Klik **Save**.
+
+### Penerapan Distribution pada MPS
+
+Ketika user membuat MPS, sistem akan otomatis menyalin nilai Distribution dari master data ke masing-masing **MPS Line** sesuai product yang diproses.
+
+Dengan demikian, setiap product dalam satu dokumen MPS dapat memiliki persentase distribusi yang berbeda. Nilai Distribution pada MPS Line juga dapat diubah sesuai kebutuhan, sedangkan nilai awal yang ditampilkan oleh sistem mengikuti konfigurasi pada master **SIS Distribution Percent**.
 ## Langkah Proses Master Production Schedule
 
 1. Buka menu **Generate MPS**

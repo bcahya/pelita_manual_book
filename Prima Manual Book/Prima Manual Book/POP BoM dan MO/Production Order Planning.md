@@ -394,6 +394,44 @@ Sistem akan membuat dokumen Production berdasarkan Qty Produce dan Total Batch y
 
 ![prod](../prod_des.png "Production") {#Figure378}
 
+## Qty pada POP
+
+Saat melakukan Production Order Planning (POP), quantity komponen — baik WIP maupun bahan baku — dapat berupa angka desimal. Akibatnya, saat POP di-generate ke Manufacturing Order (MO), quantity yang terbentuk juga bisa memiliki angka di belakang koma. Untuk WIP, quantity seharusnya berupa bilangan bulat. Oleh karena itu, sistem menyediakan konfigurasi pembulatan quantity melalui dua tahap berikut.
+
+### Konfigurasi di Master Product
+
+1. Buka menu **Product**.
+2. Tentukan **produk** yang akan dikonfigurasi.
+3. Pada field **Decimal On Production Qty**, tentukan jumlah angka di belakang koma yang diperbolehkan untuk quantity. Isi **0** jika quantity harus berupa bilangan bulat. Nilai default adalah **-1**.
+4. Klik **Save**.
+
+### Konfigurasi di Document Type POP
+
+1. Buka menu **Document Type**.
+2. Cari document type dengan **Document Base Type POP**.
+3. Tentukan **document type** yang akan dikonfigurasi.
+4. Pada field **Decimal On Production Qty**, tentukan perilaku pembulatan:
+- **Dicentang** — Quantity pada Manufacturing Order, MO Line, dan Movement mengikuti konfigurasi **Decimal On Production Qty** di master product.
+- **Tidak dicentang** — Quantity mengikuti **standard precision** pada UoM Conversion atau UoM Base.
+
+![doc](../doc_pop_2.png "Konfigurasi Document Type POP") {#Figure435}
+
+5. Klik **Save**.
+
+### Validasi Konfigurasi
+
+Konfigurasi ini berlaku untuk quantity pada **MO Line** dan **Movement**, sehingga quantity MO Line dan Movement selalu sama.
+
+Berikut contoh POP dengan **Decimal On Production Qty = Y** dan **Decimal On Production Qty = N**. Jumlah angka di belakang koma berbeda pada kedua kondisi, sesuai konfigurasi Decimal On Production Qty atau standard precision pada UoM:
+
+![qty](../qty_mo_line2.png "Manufacturing Order dengan Decimal On Production Qty") {#Figure431}
+
+![qty](../qty_move_line1.png "Inventory Move dengan Decimal On Production Qty") {#Figure432}
+
+![qty](../qty_mo_line2.png "Manufacturing Order dengan Standard Precision (UoM)") {#Figure433}
+
+![qty](../qty_move_line1.png "Inventory Move dengan Standard Precision (UoM)") {#Figure434}
+
 ### Production PPG Berdasarkan Movement
 
 Pada Primajaya Pantes Garment (PPG), proses Production memiliki mekanisme khusus, yaitu perhitungan pemakaian bahan baku berdasarkan quantity bahan yang telah diproses melalui Inventory Move dan proporsi quantity Production.
