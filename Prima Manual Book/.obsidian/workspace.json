@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Prima Manual Book/Master Production Schedule/MPS.md",
+                "file": "Prima Manual Book/POP BoM dan MO/Production Order Planning.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "MPS"
+              "title": "Production Order Planning"
             }
           }
         ]
@@ -196,22 +196,26 @@
   },
   "active": "069fb2af657edcc7",
   "lastOpenFiles": [
+    "qty_prod.png",
+    "Prima Manual Book/qty_prod.png",
+    "Prima Manual Book/Financial Report/Financial Report.md",
+    "Prima Manual Book/line_set.png",
+    "Prima Manual Book/kolom_set.png",
+    "Prima Manual Book/fin.png",
+    "Prima Manual Book/Sales Order/Sales Order.md",
+    "Prima Manual Book/so_asi.png",
+    "so_asi.png",
+    "Prima Manual Book/Mekanisme Movement/Mekanisme Movement.md",
+    "Prima Manual Book/Master Production Schedule/MPS.md",
     "Prima Manual Book/Report/Report.md",
     "Prima Manual Book/POP BoM dan MO/Production Order Planning.md",
     "doc_pop_2.png",
     "Prima Manual Book/doc_pop_2.png",
     "Prima Manual Book/qty_mo_line1.png",
     "Prima Manual Book/qty_move_line1.png",
-    "Prima Manual Book/qty_mo_line2.png",
-    "Prima Manual Book/qty_move_line2.png",
-    "Prima Manual Book/print_mo.png",
-    "Prima Manual Book/print_prod.png",
-    "Prima Manual Book/print_list_prod.png",
     "Prima Manual Book/POP BoM dan MO/Manufacturing Order.md",
     "Prima Manual Book/POP BoM dan MO/Production Order Planning Subcon.md",
     "Prima Manual Book/POP BoM dan MO/Inventory Move POP.md",
-    "move_01.png",
-    "Prima Manual Book/Master Production Schedule/MPS.md",
     "Prima Manual Book/Allowance Penerimaan atau Material Receipt/Allowance Penerimaan atau Material Receipt.md",
     "Prima Manual Book/Document Type/Document Type.md",
     "Prima Manual Book/Format Report/Format Report.md",
@@ -224,13 +228,10 @@
     "Prima Manual Book/Contract Management/Contract Management.md",
     "Prima Manual Book/Estimated Landed Cost/Estimated Landed Cost.md",
     "Prima Manual Book/Konfigurasi di Server/Konfigurasi di Server.md",
-    "Prima Manual Book/Mekanisme Movement/Mekanisme Movement.md",
     "Prima Manual Book/Material Receipt/Material Receipt.md",
     "Prima Manual Book/Mekanisme Pembayaran/Mekanisme Pembayaran.md",
     "Prima Manual Book/Kontra Bon/Kontra Bon.md",
     "Prima Manual Book/Konfigurasi Document Type/Konfigurasi Document Type.md",
-    "Prima Manual Book/Attribute Set Instance/Attribute Set Instance.md",
-    "Prima Manual Book/Konfigurasi Charge/Konfigurasi Charge.md",
     "Prima Manual Book/Mekanisme Posting Jurnal",
     "Prima Manual Book/Register Saldo Bank",
     "Prima Manual Book/Business Partner",

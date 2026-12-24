@@ -49,6 +49,7 @@ Jika menggunakan **Calculation**, pilih metode perhitungan berikut:
 | **Amount Type**   | Pilih **Balance (Expected Sign)** agar saldo ditampilkan sesuai karakteristik akun (debit atau kredit).                                   |
 | **Report Source** | Tentukan akun yang digunakan sebagai sumber data. Jika baris hanya berfungsi sebagai judul atau heading, parameter ini dapat dikosongkan. |
 "Konfigurasi Parameter Lain"{#Tabel15}
+
 ## Konfigurasi Report Column Set
 
 **Report Column Set** digunakan untuk menentukan informasi dan periode yang ditampilkan pada kolom laporan.
@@ -68,6 +69,56 @@ Pilih jenis periode sesuai kebutuhan pelaporan.
 |**Total**|Menampilkan akumulasi seluruh data hingga periode laporan.|
 |**Year**|Menampilkan data dalam satu tahun fiskal.|
 "Period Type"{#Tabel16}
+
+## Konfigurasi Report dengan Cost Center
+
+Data laporan keuangan dapat ditarik berdasarkan **Cost Center**, sehingga user dapat mengetahui nilai pada akun tertentu untuk Cost Center tertentu. Konfigurasi ini dilakukan pada **Report Column Set** dan **Report Line Set**.
+
+### Konfigurasi Cost Center di Report Column Set
+
+1. Buka menu **Report Column Set**.
+2. Tentukan **Column Set** yang akan diproses.
+3. Masuk ke tab **Report Column**.
+4. Pada field **Column Type**, pilih **Segment Value**.
+5. Pada field **Type**, pilih **Cost Center**.
+
+![set](../kolom_set.png "Konfigurasi di Column Set") {#Figure435}
+
+6. Klik **Save**.
+
+### Konfigurasi Cost Center di Report Line Set
+
+Selain di Column Set, Cost Center juga dapat dikonfigurasi di Report Line Set:
+
+1. Buka menu **Report Line Set**.
+2. Tentukan **Line Set** yang akan diproses.
+3. Masuk ke tab **Report Line**, lalu masuk ke tab **Report Source**.
+4. Pada field **Type**, pilih **Combination**.
+5. Pada field **Account Element**, tentukan akun atas line set tersebut.
+6. Pada field **Cost Center**, tentukan Cost Center yang akan diproses.
+
+![set](../line_set.png "Konfigurasi di Line Set") {#Figure436}
+
+7. Klik **Save**.
+
+### Memproses Laporan Keuangan
+
+Setelah konfigurasi selesai, proses laporan keuangan dengan langkah berikut:
+
+1. Buka menu **Financial Report**.
+2. Tentukan **report** yang akan diproses.
+3. Pilih **Accounting Schema**.
+4. Pilih **Calendar** dan **Periode** laporan.
+5. Pilih **Report Line Set**.
+6. Pilih **Report Column Set**.
+7. Tentukan **Organization** yang akan ditampilkan.
+8. Atur parameter tambahan sesuai kebutuhan, seperti **Exclude Adjustment Period** atau **List Sources**.
+9. Klik **Create Report**.
+10. Tentukan parameter sesuai kebutuhan.
+11. Klik **OK**.
+
+![set](../fin.png "Report dengan Cost Center") {#Figure437}
+
 ## Laporan Gabungan Outlet
 
 Financial Report dapat menampilkan data gabungan dari beberapa outlet menggunakan struktur organisasi (**Tree**).

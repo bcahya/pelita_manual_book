@@ -80,7 +80,7 @@ Untuk transaksi Sales Order pada produk yang menggunakan **ASI**, lakukan konfig
 6. Centang field **Using Attribute**.
 7. Klik **Save**.
 
-#### Langkah Sales Order dengan Product ASI
+#### Langkah Sales Order dengan ASI Manual
 
 Setelah Document Type dikonfigurasi, ikuti langkah berikut:
 
@@ -101,6 +101,28 @@ Setelah Document Type dikonfigurasi, ikuti langkah berikut:
 15. Klik **Complete** pada dokumen.
 
 Informasi ASI otomatis tersalin ke **Shipment**, sehingga user tidak perlu menentukan ASI kembali saat proses Shipment.
+
+#### Langkah Sales Order dengan Generate ASI
+
+1. Buka menu **Sales Order**.
+2. Pilih **Document Type** sesuai kebutuhan transaksi.
+3. Input informasi pada bagian **Header**.
+4. Pilih **Warehouse** yang digunakan untuk transaksi.
+5. Sistem otomatis mengisi **ICPL** dan **Price List** berdasarkan konfigurasi Warehouse.
+6. Buka tab **Order Line**.
+7. Input **Product** dan **Quantity**.
+8. Klik button **Generate Attributes**.
+9. Klik **Requery**.
+10. Pilih **ASI** dan **Qty** yang akan dipindahkan. Untuk memfilter ASI berdasarkan Purchase Order, input nomor dokumen PO pada field **ASI Description**.
+
+![asi](../so_asi.png "Generate Attribute Set Instance") {#Figure375}
+
+8. Klik **SIS Generate Attributes**.
+9. Klik **Save**.
+10. Field **Qty ASI** terisi otomatis sesuai **Qty** pada masing-masing ASI. Field ini menampilkan total quantity dari seluruh ASI yang ada.
+11. Klik **Complete**.
+
+Pada tab **Attribute**, sistem menampilkan ASI yang berhasil ter-generate sesuai ASI yang dipilih, dengan quantity masing-masing ASI sesuai yang telah ditentukan.
 ## Proses Shipment
 
 Shipment merupakan dokumen yang digunakan untuk mencatat proses pengiriman barang kepada customer. Informasi Shipment yang terbentuk secara otomatis akan mengacu pada Sales Order, termasuk **Product, Quantity, Price**, dan informasi terkait lainnya. Proses Shipment:

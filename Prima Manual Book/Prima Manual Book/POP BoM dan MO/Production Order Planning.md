@@ -448,6 +448,29 @@ Selanjutnya, Production dilakukan dalam dua batch dengan pembagian sebagai berik
 - **Production MO 2:** Production sebanyak 20 pcs dari total target 30 pcs. Sistem menghitung kebutuhan bahan baku sebesar 22 pcs berdasarkan proporsi Movement. Hasil Production sebanyak 22 pcs karena masih berada dalam batas Allowance Production.
 
 Dengan mekanisme ini, sistem menyesuaikan pemakaian bahan baku berdasarkan proporsi Movement yang telah diproses, sehingga perhitungan kebutuhan bahan baku tetap mengikuti realisasi pergerakan persediaan dan ketentuan Allowance yang berlaku.
+
+### Qty Consume Production
+
+Dalam proses production, pemakaian bahan baku atau material lain yang terdapat pada BoM dapat dihitung menggunakan beberapa dasar, yaitu berdasarkan quantity Inventory Move atau berdasarkan perhitungan quantity pada MO Line.
+
+Khusus untuk **Production Non Back Order**, terdapat dua mekanisme perhitungan Qty Consume, yaitu berdasarkan quantity movement dan berdasarkan quantity MO Line. Pengaturan mekanisme tersebut dilakukan melalui konfigurasi Document Type POP dengan langkah berikut:
+
+1. Buka menu **Document Type**.
+2. Tentukan Document Type POP yang akan dikonfigurasi.
+3. Pada field **Production Use Movement**, tentukan mekanisme perhitungan Qty Consume:
+- **Dicentang:** Qty Consume dihitung berdasarkan quantity movement pada locator.
+- **Tidak dicentang:** Qty Consume dihitung berdasarkan quantity pada MO Line.
+
+![prod](../qty_prod.png "Konfigurasi Qty Production di Document Type POP") {#Figure437}
+
+4. Klik **Save** untuk menyimpan konfigurasi.
+
+
+Penjelasan mengenai mekanisme perhitungan Qty Consume berdasarkan quantity movement telah dibahas pada subbab **Production PPG Berdasarkan Movement**.
+
+Sementara itu, jika menggunakan perhitungan berdasarkan MO Line, Qty Consume akan tetap mengikuti hasil perhitungan BoM pada MO Line, berapa pun quantity yang diproduksi dalam satu MO.
+
+Artinya, meskipun quantity produksi lebih kecil atau lebih besar dari target quantity MO, Qty Consume tetap menggunakan quantity yang telah dihitung pada MO Line dan tidak menyesuaikan dengan realisasi quantity produksi. Mekanisme ini hanya berlaku untuk Production Non Back Order.
 ## Event Marketing
 
 Saat membuat Production Order Planning (POP), perusahaan menentukan **Event Marketing** yang menjadi target produksi tersebut — misalnya Natal, Imlek, Lebaran, atau Liburan. Dengan demikian, setiap POP dapat dikaitkan dengan event yang dituju, dan POP untuk setiap event akan berbeda-beda.
