@@ -157,6 +157,35 @@ Saat dokumen disimpan, field **Prepayment** terisi otomatis. Berikut contoh jurn
 
 ![jurnal](../Screenshot_2026-08-26_153407.png "Jurnal Pre Payment") {#Figure272}
 
+### Pre Payment Multi Currency
+
+Purchase Order valas (valuta asing) juga mendukung mekanisme **Down Payment (DP)**. DP dibayarkan perusahaan dalam mata uang **Rupiah**, sedangkan Purchase Order menggunakan mata uang **valas**. Karena perbedaan mata uang ini, terdapat penyesuaian saat melakukan Payment Allocation atas DP ke invoice PO valas.
+
+#### Langkah DP atas PO Valas
+
+1. Buka menu **Payment and Receipt**.
+2. Pilih **Bank** yang digunakan untuk pembayaran.
+3. Tentukan **Bank Account** yang akan digunakan.
+4. Tentukan **Document Type** yang akan digunakan.
+5. Pilih **Business Partner** yang akan diproses.
+6. Input nomor dokumen Purchase Order pada field **Order**.
+7. Input **Payment Amount**.
+8. Klik **Save**.
+9. Klik **Complete** pada dokumen Payment and Receipt.
+
+Setelah DP diproses, lakukan rekonsiliasi melalui Bank Statement. Langkah lengkapnya dapat dilihat pada sub bab **Bank Statement atas Pre Payment**. Setelah Bank Statement diproses, lanjutkan ke Payment Allocation.
+
+### Payment Allocation DP (Rupiah) dengan Invoice Valas
+
+1. Buka menu **Payment Allocation**.
+2. Tentukan **Business Partner**.
+3. Centang field **Multi Currency**.
+4. Tentukan **Payment** yang akan diproses. Sistem juga menampilkan informasi **BG Number** pada window tersebut sebagai referensi transaksi.
+5. Tentukan **invoice** yang akan diproses atas payment tersebut.
+6. Pada kolom **Applied Invoice**, input nilai sesuai nominal pada payment dengan **nilai minus**.
+7. Klik **Process**.
+
+Setelah diproses, sistem membuat dokumen **Allocation**, yang ditampilkan di bagian bawah menu sebelah kanan. Setelah Pre Payment dialokasikan ke invoice tertentu, tagihan pada invoice tersebut berkurang senilai Pre Payment. Saat dilakukan payment atas invoice tersebut, sisa tagihan sudah dikurangi oleh Pre Payment.
 ## Bank Statement atas Pre Payment
 
 Setelah Pre Payment diproses, lakukan rekonsiliasi (Bank Statement) atas Pre Payment tersebut. Rekonsiliasi harus diproses terlebih dahulu karena syarat untuk melakukan Allocation adalah Pre Payment sudah ter-rekonsiliasi. Ikuti langkah berikut untuk melakukan rekonsiliasi manual:

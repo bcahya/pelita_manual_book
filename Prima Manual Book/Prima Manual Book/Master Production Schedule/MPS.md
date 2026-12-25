@@ -57,7 +57,7 @@ Dengan demikian, setiap product dalam satu dokumen MPS dapat memiliki persentase
 3. Pilih file **CSV** sebagai sumber data produksi
 
 
-	![Generate MPS](../SIS_MPS.png "SIS Generate MPS") {#Figure27}
+	![Generate MPS](../gen_mps.png "SIS Generate MPS") {#Figure27}
 
 
 	
@@ -67,7 +67,7 @@ Dengan demikian, setiap product dalam satu dokumen MPS dapat memiliki persentase
   - Quantity produk
   - Mapping data pada file CSV
 
-	![MPS](../MPS_2.png "Hasil Generate MPS") {#Figure28}
+	![MPS](../mps.png "Hasil Generate MPS") {#Figure28}
 
 
 	

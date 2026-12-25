@@ -996,7 +996,7 @@ Ikuti langkah berikut untuk mengakses Laporan Listing Invoice:
 
 Berikut contoh Laporan Listing Invoice:
 
-![listing](../listing_invoice.png "Laporan Listing Invoice") {#Figure415}
+![listing](../list_invoice.png "Laporan Listing Invoice") {#Figure415}
 
 ## Report Monitoring Production
 
